@@ -1,0 +1,259 @@
+{
+  "schema": {
+    "organ_col": "cancer_organ",
+    "stage_col": "stage_label",
+    "curability_col": "favorable_outcome",
+    "survival_col": "survival_months",
+    "cont_features": [
+      "tumor_size_mm",
+      "roi_area_pct_proxy",
+      "grade",
+      "lymph_nodes_pos",
+      "metastasis_flag",
+      "age",
+      "treatment_received"
+    ],
+    "roi_features": [
+      "tumor_size_mm",
+      "roi_area_pct_proxy",
+      "treatment_received"
+    ],
+    "clinical_only_features": [
+      "grade",
+      "lymph_nodes_pos",
+      "metastasis_flag",
+      "age"
+    ]
+  },
+  "split_sizes": {
+    "train": 5195,
+    "val": 1113,
+    "test": 1114
+  },
+  "training_seconds": 18.98,
+  "nn_best_epoch": 40,
+  "calibration_full": {
+    "stage_weights": [
+      0.20340509718703015,
+      0.7206159277230423,
+      2.8882550718740152e-18,
+      0.07597897508992751
+    ],
+    "curability_weights": [
+      0.33768975257957345,
+      0.3746930213237837,
+      0.0,
+      0.2876172260966428
+    ],
+    "survival_weights": [
+      0.1633919889605707,
+      0.5220645110277353,
+      0.31454350001169407
+    ],
+    "stage_temperature": 0.9064453124999998
+  },
+  "calibration_roi": {
+    "stage_weights": [
+      0.14478175982302846,
+      0.4748926819173349,
+      1.9687932828518932e-17,
+      0.3803255582596366
+    ],
+    "curability_weights": [
+      0.7149832586990085,
+      0.11132491596633394,
+      0.13176316317183936,
+      0.041928662162818355
+    ],
+    "survival_weights": [
+      0.7691407881963775,
+      7.030131172504121e-18,
+      0.23085921180362248
+    ],
+    "stage_temperature": 0.9355468749999999
+  },
+  "organ_roi_stats": {
+    "Breast Cancer": {
+      "scale_mm_median": 120.0,
+      "tumor_size_p10": 12.0,
+      "tumor_size_p90": 55.0
+    },
+    "Lung and Colon Cancer": {
+      "scale_mm_median": 120.0,
+      "tumor_size_p10": 17.0,
+      "tumor_size_p90": 79.0
+    }
+  },
+  "test_metrics_full_clinical": {
+    "ClinicalStagePrognosisNet": {
+      "stage_accuracy": 0.8850987432675045,
+      "stage_macro_f1": 0.8907476054109316,
+      "stage_weighted_f1": 0.8851916325003677,
+      "stage_log_loss": 0.309087336063385,
+      "stage_ece": 0.017206830706587795,
+      "curability_accuracy": 0.7549371633752244,
+      "curability_f1": 0.8230719377835386,
+      "curability_roc_auc": 0.807581891792418,
+      "curability_log_loss": 0.5005927085876465,
+      "survival_mae_months": 27.041818618774414,
+      "survival_rmse_months": 43.88756413988833,
+      "survival_r2": 0.25703364610671997
+    },
+    "HistGradientBoosting": {
+      "stage_accuracy": 0.881508078994614,
+      "stage_macro_f1": 0.885720970472506,
+      "stage_weighted_f1": 0.8814271524806202,
+      "stage_log_loss": 0.3035166615581757,
+      "stage_ece": 0.02772073491674093,
+      "curability_accuracy": 0.7594254937163375,
+      "curability_f1": 0.8229854689564069,
+      "curability_roc_auc": 0.8040450777292885,
+      "curability_log_loss": 0.5038726336149825,
+      "survival_mae_months": 26.06702693627981,
+      "survival_rmse_months": 39.448041109820984,
+      "survival_r2": 0.3997431473834827
+    },
+    "ExtraTrees": {
+      "stage_accuracy": 0.7980251346499102,
+      "stage_macro_f1": 0.7893471029270129,
+      "stage_weighted_f1": 0.7911465000529071,
+      "stage_log_loss": 0.4857791610090282,
+      "stage_ece": 0.1428681050733523,
+      "curability_accuracy": 0.7396768402154399,
+      "curability_f1": 0.8196517412935324,
+      "curability_roc_auc": 0.809827015090173,
+      "curability_log_loss": 0.5137196139406364,
+      "survival_mae_months": 26.462995773674074,
+      "survival_rmse_months": 40.15272568629047,
+      "survival_r2": 0.378106086856577
+    },
+    "RandomForest": {
+      "stage_accuracy": 0.8913824057450629,
+      "stage_macro_f1": 0.8928249892625444,
+      "stage_weighted_f1": 0.8912272270070433,
+      "stage_log_loss": 0.3178467613727227,
+      "stage_ece": 0.0625045719413106,
+      "curability_accuracy": 0.7612208258527827,
+      "curability_f1": 0.8268229166666666,
+      "curability_roc_auc": 0.8120458488879541,
+      "curability_log_loss": 0.4981788068336979,
+      "survival_mae_months": 26.462995773674074,
+      "survival_rmse_months": 40.15272568629047,
+      "survival_r2": 0.378106086856577
+    },
+    "Sklearn_Ensemble": {
+      "stage_accuracy": 0.8940754039497307,
+      "stage_macro_f1": 0.8948417938942661,
+      "stage_weighted_f1": 0.8940117515721271,
+      "stage_log_loss": 0.3341276875194847,
+      "stage_ece": 0.07563095693029118,
+      "curability_accuracy": 0.7621184919210053,
+      "curability_f1": 0.8273615635179153,
+      "curability_roc_auc": 0.810696321222637,
+      "curability_log_loss": 0.4981189336250106,
+      "survival_mae_months": 26.06215364426334,
+      "survival_rmse_months": 39.47689526236234,
+      "survival_r2": 0.3988647140520588
+    },
+    "Calibrated_Stage2_Ensemble": {
+      "stage_accuracy": 0.8850987432675045,
+      "stage_macro_f1": 0.8869484153206743,
+      "stage_weighted_f1": 0.8851313214313364,
+      "stage_log_loss": 0.2944417416152808,
+      "stage_ece": 0.026594127096645992,
+      "curability_accuracy": 0.7612208258527827,
+      "curability_f1": 0.8259162303664922,
+      "curability_roc_auc": 0.8114376851218956,
+      "curability_log_loss": 0.4958948348366114,
+      "survival_mae_months": 25.854263708407455,
+      "survival_rmse_months": 39.41795239565456,
+      "survival_r2": 0.4006584815001272
+    }
+  },
+  "test_metrics_roi_only": {
+    "ClinicalStagePrognosisNet": {
+      "stage_accuracy": 0.6741472172351886,
+      "stage_macro_f1": 0.6291543258853323,
+      "stage_weighted_f1": 0.6512862843500803,
+      "stage_log_loss": 0.7607319951057434,
+      "stage_ece": 0.07463244550746047,
+      "curability_accuracy": 0.7271095152603232,
+      "curability_f1": 0.8137254901960784,
+      "curability_roc_auc": 0.7002173265331161,
+      "curability_log_loss": 0.5735182762145996,
+      "survival_mae_months": 27.499120712280273,
+      "survival_rmse_months": 44.12825047783308,
+      "survival_r2": 0.24886220693588257
+    },
+    "HistGradientBoosting": {
+      "stage_accuracy": 0.670556552962298,
+      "stage_macro_f1": 0.603040339152591,
+      "stage_weighted_f1": 0.6393906708362156,
+      "stage_log_loss": 0.7353059982214757,
+      "stage_ece": 0.02809269377639201,
+      "curability_accuracy": 0.7208258527827648,
+      "curability_f1": 0.8104814137720902,
+      "curability_roc_auc": 0.7078342709921657,
+      "curability_log_loss": 0.5745203835301146,
+      "survival_mae_months": 28.454855603310143,
+      "survival_rmse_months": 43.49742799597361,
+      "survival_r2": 0.2701839698816815
+    },
+    "ExtraTrees": {
+      "stage_accuracy": 0.6723518850987432,
+      "stage_macro_f1": 0.6134988706333736,
+      "stage_weighted_f1": 0.6478966561070985,
+      "stage_log_loss": 0.74313810838258,
+      "stage_ece": 0.026799698835974446,
+      "curability_accuracy": 0.7235188509874326,
+      "curability_f1": 0.8115055079559363,
+      "curability_roc_auc": 0.711336032388664,
+      "curability_log_loss": 0.575700006728483,
+      "survival_mae_months": 28.42671940606399,
+      "survival_rmse_months": 43.35642380004075,
+      "survival_r2": 0.27490794239707783
+    },
+    "RandomForest": {
+      "stage_accuracy": 0.670556552962298,
+      "stage_macro_f1": 0.6060776863969097,
+      "stage_weighted_f1": 0.6414551975204114,
+      "stage_log_loss": 0.7362039164054758,
+      "stage_ece": 0.025225329275447957,
+      "curability_accuracy": 0.7199281867145422,
+      "curability_f1": 0.8095238095238095,
+      "curability_roc_auc": 0.7123280228543387,
+      "curability_log_loss": 0.5864860630988713,
+      "survival_mae_months": 28.42671940606399,
+      "survival_rmse_months": 43.35642380004075,
+      "survival_r2": 0.27490794239707783
+    },
+    "Sklearn_Ensemble": {
+      "stage_accuracy": 0.6723518850987432,
+      "stage_macro_f1": 0.6077748552772999,
+      "stage_weighted_f1": 0.6419022949350185,
+      "stage_log_loss": 0.7348199483624716,
+      "stage_ece": 0.024321487676805868,
+      "curability_accuracy": 0.7208258527827648,
+      "curability_f1": 0.8100183262064753,
+      "curability_roc_auc": 0.7130466025202868,
+      "curability_log_loss": 0.5748578281961807,
+      "survival_mae_months": 28.42329544503782,
+      "survival_rmse_months": 43.42986109663077,
+      "survival_r2": 0.27244953405332817
+    },
+    "Calibrated_Stage2_Ensemble": {
+      "stage_accuracy": 0.670556552962298,
+      "stage_macro_f1": 0.6069594916219305,
+      "stage_weighted_f1": 0.6408816350537535,
+      "stage_log_loss": 0.7261568649577541,
+      "stage_ece": 0.027720900114782104,
+      "curability_accuracy": 0.7262118491921006,
+      "curability_f1": 0.8125384142593731,
+      "curability_roc_auc": 0.7096815465236519,
+      "curability_log_loss": 0.5717510523665591,
+      "survival_mae_months": 27.442036319565908,
+      "survival_rmse_months": 43.70223761248338,
+      "survival_r2": 0.26329504567792306
+    }
+  }
+}

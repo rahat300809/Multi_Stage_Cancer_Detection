@@ -1,0 +1,15 @@
+{
+  "dataset": "briscdataset/brisc2025 (external unseen test)",
+  "num_tumor_images": 860,
+  "md5_overlap_with_multi_cancer_130k": 0,
+  "organ_accuracy": 0.9953,
+  "zeroshot_26class_accuracy": 0.8977,
+  "brain_3class_accuracy": 0.9,
+  "brain_3class_macro_f1": 0.8993,
+  "brain_3class_mcc": 0.8504,
+  "malignancy_flagged_rate": 0.9988,
+  "pointing_game_exact_acc": 0.2058,
+  "pointing_game_24px_acc": 0.4244,
+  "bbox_gt_hit_rate": 0.9988,
+  "mean_box_iou": 0.0556
+}

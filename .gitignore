@@ -1,0 +1,16 @@
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Large model weights (>100 MB GitHub limit) & local machine split CSVs
+checkpoints/*.pt
+checkpoints_stage2/*.pkl
+artifacts/*.csv
+artifacts/test_*.png
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/

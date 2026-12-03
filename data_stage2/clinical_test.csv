@@ -1,0 +1,1115 @@
+record_id,source_dataset,cancer_organ,age,tumor_size_mm,roi_area_pct_proxy,grade,lymph_nodes_pos,metastasis_flag,treatment_received,stage_label,survival_months,favorable_outcome
+METABRIC_BRCA_00375,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,72.69,23.0,3.6736111111111116,3,1,0,1,1,143.16666669999998,1
+SEER_BRCA_02150,reihanenamdari/breast-cancer,Breast Cancer,48.0,37.0,9.506944444444446,2,10,0,1,2,70.0,1
+ZKS_LUNG_LC-0816,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,53.0,19.506944444444443,2,0,0,1,1,23.0,1
+ZKS_LUNG_LC-1630,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,8.0,0.5,2,0,0,1,0,70.0,0
+ZKS_LUNG_LC-1629,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,29.0,5.840277777777778,2,0,0,1,1,19.0,1
+ZKS_LUNG_LC-1340,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,55.0,21.006944444444443,2,0,0,1,2,18.0,0
+METABRIC_BRCA_05135,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,38.59,35.0,8.506944444444446,3,0,0,1,1,37.36666667,0
+METABRIC_BRCA_03181,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,43.6,14.0,1.3611111111111112,3,0,0,1,0,178.16666669999998,0
+METABRIC_BRCA_00436,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,88.29,13.0,1.1736111111111112,3,0,0,1,0,75.5,0
+SEER_BRCA_01847,reihanenamdari/breast-cancer,Breast Cancer,64.0,15.0,1.5625,2,1,0,1,1,98.0,1
+ZKS_LUNG_LC-0600,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,85.0,50.0,17.361111111111114,2,0,1,1,3,4.0,0
+SEER_BRCA_03205,reihanenamdari/breast-cancer,Breast Cancer,33.0,40.0,11.11111111111111,3,17,0,1,2,10.0,0
+ZKS_LUNG_LC-0708,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,52.0,18.77777777777778,2,0,0,1,1,53.0,0
+SEER_BRCA_03877,reihanenamdari/breast-cancer,Breast Cancer,43.0,23.0,3.6736111111111116,2,1,0,1,1,59.0,1
+METABRIC_BRCA_05475,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,73.55,23.0,3.6736111111111116,2,3,0,1,1,2.5333333330000003,0
+METABRIC_BRCA_05092,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.37,20.0,2.7777777777777777,3,1,0,1,1,174.56666669999998,0
+ZKS_LUNG_LC-0815,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,54.0,15.0,1.5625,2,0,0,1,0,63.0,0
+SEER_BRCA_01753,reihanenamdari/breast-cancer,Breast Cancer,57.0,15.0,1.5625,3,17,0,1,2,14.0,0
+ZKS_LUNG_LC-0580,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,51.0,18.062499999999996,2,0,0,1,2,19.0,0
+METABRIC_BRCA_05214,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,66.57,20.0,2.7777777777777777,2,0,0,1,0,107.36666670000001,0
+METABRIC_BRCA_04289,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,65.49,20.0,2.7777777777777777,1,0,0,1,0,96.83333333,0
+SEER_BRCA_00320,reihanenamdari/breast-cancer,Breast Cancer,58.0,8.0,0.5,1,1,0,1,1,104.0,1
+SEER_BRCA_00863,reihanenamdari/breast-cancer,Breast Cancer,31.0,35.0,8.506944444444446,2,2,0,1,1,54.0,0
+SEER_BRCA_03870,reihanenamdari/breast-cancer,Breast Cancer,35.0,80.0,44.44444444444444,3,12,0,1,2,99.0,1
+METABRIC_BRCA_04709,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,49.02,20.0,2.7777777777777777,2,0,0,1,0,146.7666667,1
+METABRIC_BRCA_05464,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,65.58,18.0,2.25,2,2,0,1,1,116.53333329999998,0
+ZKS_LUNG_LC-0757,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,44.0,29.0,5.840277777777778,2,0,0,1,0,64.0,0
+SEER_BRCA_02092,reihanenamdari/breast-cancer,Breast Cancer,63.0,30.0,6.25,3,1,0,1,1,49.0,1
+SEER_BRCA_02621,reihanenamdari/breast-cancer,Breast Cancer,65.0,33.0,7.562500000000001,3,1,0,1,1,80.0,1
+ZKS_LUNG_LC-1597,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,40.0,11.11111111111111,2,0,0,1,1,43.0,0
+ZKS_LUNG_LC-1230,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,77.0,40.0,11.11111111111111,2,0,0,1,2,20.0,0
+SEER_BRCA_01542,reihanenamdari/breast-cancer,Breast Cancer,48.0,21.0,3.0624999999999996,2,2,0,1,1,59.0,1
+SEER_BRCA_02299,reihanenamdari/breast-cancer,Breast Cancer,56.0,75.0,39.0625,3,1,0,1,2,78.0,1
+SEER_BRCA_02570,reihanenamdari/breast-cancer,Breast Cancer,68.0,56.0,21.77777777777778,2,1,0,1,2,33.0,0
+SEER_BRCA_03262,reihanenamdari/breast-cancer,Breast Cancer,49.0,20.0,2.7777777777777777,3,1,0,1,1,63.0,1
+METABRIC_BRCA_04236,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,73.91,18.0,2.25,3,1,0,1,1,203.7,0
+ZKS_LUNG_LC-0311,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,21.0,3.0624999999999996,2,0,0,1,0,80.0,0
+METABRIC_BRCA_00578,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.64,42.0,12.249999999999998,2,6,0,1,1,110.1,1
+METABRIC_BRCA_04706,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.48,15.0,1.5625,3,0,0,1,0,55.66666667,0
+SEER_BRCA_01145,reihanenamdari/breast-cancer,Breast Cancer,59.0,15.0,1.5625,1,2,0,1,1,98.0,1
+ZKS_LUNG_LC-0032,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,35.0,8.506944444444446,2,0,0,1,0,50.0,1
+SEER_BRCA_01193,reihanenamdari/breast-cancer,Breast Cancer,46.0,25.0,4.340277777777779,2,1,0,1,1,105.0,1
+ZKS_LUNG_LC-0504,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,89.0,55.00694444444445,2,0,1,1,3,7.0,1
+SEER_BRCA_00690,reihanenamdari/breast-cancer,Breast Cancer,58.0,100.0,65.0,3,2,0,1,2,66.0,1
+METABRIC_BRCA_00380,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,83.9,25.0,4.340277777777779,3,1,0,1,1,69.33333333,0
+SEER_BRCA_01585,reihanenamdari/breast-cancer,Breast Cancer,34.0,40.0,11.11111111111111,3,3,0,1,1,93.0,1
+ZKS_LUNG_LC-0085,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,43.0,12.840277777777779,2,0,1,1,3,2.0,0
+SEER_BRCA_00375,reihanenamdari/breast-cancer,Breast Cancer,55.0,45.0,14.0625,3,13,0,1,2,90.0,1
+METABRIC_BRCA_00536,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.88,20.0,2.7777777777777777,3,0,0,1,0,147.3666667,0
+SEER_BRCA_01988,reihanenamdari/breast-cancer,Breast Cancer,50.0,30.0,6.25,3,6,0,1,2,73.0,1
+SEER_BRCA_01563,reihanenamdari/breast-cancer,Breast Cancer,46.0,28.0,5.444444444444445,2,2,0,1,1,58.0,1
+SEER_BRCA_01346,reihanenamdari/breast-cancer,Breast Cancer,61.0,15.0,1.5625,2,1,0,1,1,93.0,1
+SEER_BRCA_03060,reihanenamdari/breast-cancer,Breast Cancer,48.0,20.0,2.7777777777777777,3,2,0,1,1,61.0,1
+SEER_BRCA_03486,reihanenamdari/breast-cancer,Breast Cancer,56.0,11.0,0.8402777777777777,2,1,0,1,1,105.0,1
+METABRIC_BRCA_04796,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,53.18,25.0,4.340277777777779,2,0,0,1,1,128.2666667,1
+METABRIC_BRCA_05471,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.54,13.0,1.1736111111111112,3,0,0,1,0,185.7666667,1
+METABRIC_BRCA_00494,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,77.22,40.0,11.11111111111111,3,21,0,1,2,36.63333333,0
+SEER_BRCA_02426,reihanenamdari/breast-cancer,Breast Cancer,50.0,30.0,6.25,2,4,0,1,2,68.0,1
+ZKS_LUNG_LC-0838,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,23.0,3.6736111111111116,2,0,0,1,0,98.0,1
+ZKS_LUNG_LC-1675,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,47.0,15.340277777777779,2,0,0,1,2,27.0,0
+ZKS_LUNG_LC-0790,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,35.0,8.506944444444446,2,0,1,1,2,22.0,0
+SEER_BRCA_03257,reihanenamdari/breast-cancer,Breast Cancer,42.0,9.0,0.5625,1,2,0,1,1,82.0,1
+ZKS_LUNG_LC-1161,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,74.0,17.0,2.006944444444444,2,0,0,1,0,48.0,1
+SEER_BRCA_00170,reihanenamdari/breast-cancer,Breast Cancer,69.0,40.0,11.11111111111111,2,2,0,1,1,62.0,0
+SEER_BRCA_03368,reihanenamdari/breast-cancer,Breast Cancer,53.0,2.0,0.5,2,1,0,1,1,93.0,1
+ZKS_LUNG_LC-1244,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,72.0,88.0,53.77777777777777,2,0,1,1,3,4.0,0
+ZKS_LUNG_LC-1053,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,69.0,47.0,15.340277777777779,2,0,0,1,1,37.0,1
+SEER_BRCA_03849,reihanenamdari/breast-cancer,Breast Cancer,58.0,25.0,4.340277777777779,3,3,0,1,1,55.0,1
+SEER_BRCA_03754,reihanenamdari/breast-cancer,Breast Cancer,49.0,47.0,15.340277777777779,3,3,0,1,1,27.0,1
+ZKS_LUNG_LC-0269,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,49.0,42.0,12.249999999999998,2,0,1,1,3,1.0,0
+ZKS_LUNG_LC-1660,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,86.0,101.0,65.0,2,0,1,1,3,13.0,0
+METABRIC_BRCA_04732,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,26.72,45.0,14.0625,3,3,0,1,1,149.8666667,1
+ZKS_LUNG_LC-1839,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,80.0,74.0,38.027777777777786,2,0,1,1,3,3.0,0
+SEER_BRCA_01594,reihanenamdari/breast-cancer,Breast Cancer,41.0,15.0,1.5625,2,2,0,1,1,42.0,1
+METABRIC_BRCA_04626,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,64.61,15.0,1.5625,3,0,0,1,0,143.0,0
+ZKS_LUNG_LC-1525,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,20.0,2.7777777777777777,2,0,0,1,0,25.0,1
+METABRIC_BRCA_04324,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.22,50.0,17.361111111111114,3,24,0,1,1,87.23333333,0
+SEER_BRCA_00099,reihanenamdari/breast-cancer,Breast Cancer,68.0,27.0,5.0625,1,1,0,1,1,50.0,1
+ZKS_LUNG_LC-1369,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,22.0,3.3611111111111107,2,0,0,1,0,35.0,0
+SEER_BRCA_00035,reihanenamdari/breast-cancer,Breast Cancer,51.0,10.0,0.6944444444444444,1,2,0,1,1,77.0,1
+METABRIC_BRCA_00500,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,36.56,22.0,3.3611111111111107,3,0,0,1,1,67.46666667,1
+SEER_BRCA_00849,reihanenamdari/breast-cancer,Breast Cancer,62.0,18.0,2.25,3,1,0,1,1,96.0,0
+SEER_BRCA_03223,reihanenamdari/breast-cancer,Breast Cancer,43.0,11.0,0.8402777777777777,2,1,0,1,1,54.0,1
+SEER_BRCA_03559,reihanenamdari/breast-cancer,Breast Cancer,68.0,14.0,1.3611111111111112,3,2,0,1,1,104.0,1
+SEER_BRCA_03029,reihanenamdari/breast-cancer,Breast Cancer,53.0,21.0,3.0624999999999996,2,17,0,1,2,68.0,1
+METABRIC_BRCA_04896,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,41.53,30.0,6.25,3,0,0,1,1,64.86666667,0
+METABRIC_BRCA_00538,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.89,37.0,9.506944444444446,3,26,0,1,1,24.1,0
+SEER_BRCA_02300,reihanenamdari/breast-cancer,Breast Cancer,56.0,19.0,2.506944444444444,3,6,0,1,2,82.0,1
+METABRIC_BRCA_00143,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.39,22.0,3.3611111111111107,3,2,0,1,1,54.33333333,0
+SEER_BRCA_00692,reihanenamdari/breast-cancer,Breast Cancer,55.0,23.0,3.6736111111111116,2,4,0,1,2,95.0,1
+METABRIC_BRCA_00036,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.49,22.0,3.3611111111111107,2,0,1,1,3,132.03333329999998,0
+SEER_BRCA_00381,reihanenamdari/breast-cancer,Breast Cancer,49.0,47.0,15.340277777777779,2,4,0,1,2,54.0,1
+SEER_BRCA_00893,reihanenamdari/breast-cancer,Breast Cancer,47.0,133.0,65.0,1,4,0,1,2,58.0,1
+ZKS_LUNG_LC-0018,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,13.0,1.1736111111111112,2,0,0,1,0,60.0,1
+SEER_BRCA_03237,reihanenamdari/breast-cancer,Breast Cancer,67.0,6.0,0.5,2,2,0,1,1,98.0,1
+SEER_BRCA_02054,reihanenamdari/breast-cancer,Breast Cancer,58.0,83.0,47.84027777777777,2,1,0,1,2,101.0,1
+SEER_BRCA_02496,reihanenamdari/breast-cancer,Breast Cancer,56.0,20.0,2.7777777777777777,1,2,0,1,1,82.0,1
+METABRIC_BRCA_03361,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,57.31,16.0,1.7777777777777777,3,0,0,1,0,68.2,0
+SEER_BRCA_03804,reihanenamdari/breast-cancer,Breast Cancer,56.0,54.0,20.25,2,1,0,1,2,88.0,1
+ZKS_LUNG_LC-1626,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,55.0,21.006944444444443,2,0,1,1,3,14.0,0
+METABRIC_BRCA_00120,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,72.1,26.0,4.694444444444445,3,1,0,1,1,29.06666667,0
+SEER_BRCA_03119,reihanenamdari/breast-cancer,Breast Cancer,65.0,19.0,2.506944444444444,2,1,0,1,1,94.0,1
+SEER_BRCA_01805,reihanenamdari/breast-cancer,Breast Cancer,50.0,17.0,2.006944444444444,2,1,0,1,1,63.0,1
+SEER_BRCA_03198,reihanenamdari/breast-cancer,Breast Cancer,61.0,90.0,56.25,2,1,0,1,2,93.0,1
+SEER_BRCA_01820,reihanenamdari/breast-cancer,Breast Cancer,56.0,45.0,14.0625,2,3,0,1,1,94.0,1
+METABRIC_BRCA_04623,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.88,10.0,0.6944444444444444,2,4,0,1,1,292.03333330000004,0
+METABRIC_BRCA_00228,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.35,17.0,2.006944444444444,1,1,0,1,1,10.83333333,0
+SEER_BRCA_01422,reihanenamdari/breast-cancer,Breast Cancer,57.0,42.0,12.249999999999998,1,1,0,1,1,85.0,1
+METABRIC_BRCA_03412,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,55.28,26.0,4.694444444444445,3,7,0,1,2,228.8,1
+SEER_BRCA_00709,reihanenamdari/breast-cancer,Breast Cancer,40.0,27.0,5.0625,3,4,0,1,1,100.0,1
+SEER_BRCA_02422,reihanenamdari/breast-cancer,Breast Cancer,55.0,29.0,5.840277777777778,3,10,0,1,2,106.0,1
+METABRIC_BRCA_00223,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,50.45,20.0,2.7777777777777777,3,12,0,1,1,81.33333333,0
+SEER_BRCA_00100,reihanenamdari/breast-cancer,Breast Cancer,38.0,70.0,34.027777777777786,2,24,0,1,2,54.0,0
+SEER_BRCA_00779,reihanenamdari/breast-cancer,Breast Cancer,47.0,18.0,2.25,2,1,0,1,1,99.0,1
+SEER_BRCA_00139,reihanenamdari/breast-cancer,Breast Cancer,52.0,70.0,34.027777777777786,3,9,0,1,2,104.0,1
+ZKS_LUNG_LC-0211,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,50.0,56.0,21.77777777777778,2,0,1,1,2,14.0,0
+METABRIC_BRCA_00221,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,77.72,20.0,2.7777777777777777,3,7,0,1,1,20.2,0
+SEER_BRCA_03137,reihanenamdari/breast-cancer,Breast Cancer,59.0,47.0,15.340277777777779,3,8,0,1,1,30.0,0
+SEER_BRCA_03850,reihanenamdari/breast-cancer,Breast Cancer,58.0,30.0,6.25,2,1,0,1,1,82.0,1
+SEER_BRCA_03224,reihanenamdari/breast-cancer,Breast Cancer,54.0,21.0,3.0624999999999996,2,13,0,1,2,42.0,1
+METABRIC_BRCA_05502,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,51.62,28.0,5.444444444444445,2,0,0,1,1,189.7333333,1
+METABRIC_BRCA_00506,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.74,21.0,3.0624999999999996,3,1,0,1,1,45.8,0
+SEER_BRCA_02718,reihanenamdari/breast-cancer,Breast Cancer,67.0,17.0,2.006944444444444,2,8,0,1,2,63.0,1
+METABRIC_BRCA_00414,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,72.16,21.0,3.0624999999999996,3,0,0,1,1,76.63333333,1
+METABRIC_BRCA_00440,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.73,26.0,4.694444444444445,3,1,0,1,1,100.83333329999999,1
+SEER_BRCA_00506,reihanenamdari/breast-cancer,Breast Cancer,50.0,12.0,1.0000000000000002,2,3,0,1,1,52.0,0
+METABRIC_BRCA_04809,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,43.77,14.0,1.3611111111111112,3,0,0,1,0,286.0666667,1
+SEER_BRCA_00454,reihanenamdari/breast-cancer,Breast Cancer,68.0,40.0,11.11111111111111,3,19,0,1,2,15.0,0
+ZKS_LUNG_LC-1119,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,42.0,18.0,2.25,2,0,0,1,0,51.0,1
+SEER_BRCA_02644,reihanenamdari/breast-cancer,Breast Cancer,62.0,17.0,2.006944444444444,2,1,0,1,1,56.0,1
+ZKS_LUNG_LC-1753,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,8.0,0.5,2,0,0,1,0,80.0,1
+METABRIC_BRCA_05059,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,53.69,17.0,2.006944444444444,2,0,0,1,0,257.6333333,1
+SEER_BRCA_02242,reihanenamdari/breast-cancer,Breast Cancer,49.0,11.0,0.8402777777777777,2,5,0,1,2,80.0,1
+SEER_BRCA_00845,reihanenamdari/breast-cancer,Breast Cancer,56.0,50.0,17.361111111111114,3,3,0,1,1,87.0,1
+SEER_BRCA_01143,reihanenamdari/breast-cancer,Breast Cancer,59.0,22.0,3.3611111111111107,1,1,0,1,1,76.0,1
+SEER_BRCA_00082,reihanenamdari/breast-cancer,Breast Cancer,66.0,22.0,3.3611111111111107,2,2,0,1,1,72.0,1
+METABRIC_BRCA_04882,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.71,7.0,0.5,1,0,0,1,0,266.1,0
+SEER_BRCA_01386,reihanenamdari/breast-cancer,Breast Cancer,46.0,31.0,6.6736111111111125,2,9,0,1,2,75.0,1
+ZKS_LUNG_LC-1666,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,90.0,56.25,2,0,0,1,2,15.0,0
+ZKS_LUNG_LC-1267,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,57.0,38.0,10.027777777777777,2,0,0,1,1,23.0,1
+ZKS_LUNG_LC-0560,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,28.0,5.444444444444445,2,0,0,1,0,32.0,1
+ZKS_LUNG_LC-1647,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,31.0,6.6736111111111125,2,0,0,1,1,38.0,0
+ZKS_LUNG_LC-0982,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,67.0,31.17361111111111,2,0,1,1,3,7.0,0
+SEER_BRCA_01633,reihanenamdari/breast-cancer,Breast Cancer,47.0,32.0,7.111111111111111,3,2,0,1,1,92.0,1
+SEER_BRCA_03932,reihanenamdari/breast-cancer,Breast Cancer,56.0,35.0,8.506944444444446,2,13,0,1,2,73.0,1
+ZKS_LUNG_LC-1850,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,47.0,15.340277777777779,2,0,0,1,2,21.0,0
+METABRIC_BRCA_03437,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.52,21.0,3.0624999999999996,3,0,0,1,0,108.76666670000002,1
+SEER_BRCA_02776,reihanenamdari/breast-cancer,Breast Cancer,52.0,18.0,2.25,3,3,0,1,1,70.0,1
+SEER_BRCA_01349,reihanenamdari/breast-cancer,Breast Cancer,59.0,20.0,2.7777777777777777,2,2,0,1,1,99.0,1
+SEER_BRCA_00559,reihanenamdari/breast-cancer,Breast Cancer,55.0,30.0,6.25,2,5,0,1,1,88.0,1
+METABRIC_BRCA_06232,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,71.22,30.0,6.25,2,4,0,1,1,85.0,0
+SEER_BRCA_01667,reihanenamdari/breast-cancer,Breast Cancer,31.0,80.0,44.44444444444444,2,1,0,1,2,61.0,1
+SEER_BRCA_02120,reihanenamdari/breast-cancer,Breast Cancer,48.0,14.0,1.3611111111111112,2,1,0,1,1,82.0,1
+ZKS_LUNG_LC-0178,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,30.0,6.25,2,0,0,1,0,55.0,1
+ZKS_LUNG_LC-1992,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,41.0,11.67361111111111,2,0,0,1,1,55.0,0
+SEER_BRCA_03886,reihanenamdari/breast-cancer,Breast Cancer,59.0,27.0,5.0625,3,12,0,1,2,30.0,0
+SEER_BRCA_02789,reihanenamdari/breast-cancer,Breast Cancer,40.0,37.0,9.506944444444446,2,1,0,1,1,51.0,1
+METABRIC_BRCA_04434,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,74.84,25.0,4.340277777777779,3,1,0,1,1,148.1,0
+SEER_BRCA_03307,reihanenamdari/breast-cancer,Breast Cancer,68.0,19.0,2.506944444444444,1,1,0,1,1,102.0,1
+ZKS_LUNG_LC-0789,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,63.0,27.5625,2,0,0,1,2,25.0,0
+SEER_BRCA_03930,reihanenamdari/breast-cancer,Breast Cancer,44.0,27.0,5.0625,2,4,0,1,2,60.0,1
+SEER_BRCA_03690,reihanenamdari/breast-cancer,Breast Cancer,63.0,40.0,11.11111111111111,2,4,0,1,2,71.0,1
+METABRIC_BRCA_03840,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,53.89,16.0,1.7777777777777777,2,0,0,1,0,287.2333333,1
+SEER_BRCA_02689,reihanenamdari/breast-cancer,Breast Cancer,37.0,10.0,0.6944444444444444,2,2,0,1,1,48.0,1
+ZKS_LUNG_LC-1229,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,54.0,67.0,31.17361111111111,2,0,1,1,3,4.0,0
+ZKS_LUNG_LC-0014,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,52.0,18.77777777777778,2,0,1,1,3,1.0,0
+SEER_BRCA_00158,reihanenamdari/breast-cancer,Breast Cancer,53.0,24.0,4.000000000000001,2,1,0,1,1,71.0,1
+SEER_BRCA_00973,reihanenamdari/breast-cancer,Breast Cancer,63.0,20.0,2.7777777777777777,3,1,0,1,1,24.0,0
+SEER_BRCA_00956,reihanenamdari/breast-cancer,Breast Cancer,55.0,20.0,2.7777777777777777,2,2,0,1,1,69.0,1
+METABRIC_BRCA_04331,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.34,20.0,2.7777777777777777,3,2,0,1,1,235.56666669999998,0
+METABRIC_BRCA_03365,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,51.18,27.0,5.0625,2,1,0,1,1,241.6,1
+SEER_BRCA_02131,reihanenamdari/breast-cancer,Breast Cancer,36.0,32.0,7.111111111111111,2,1,0,1,2,75.0,1
+ZKS_LUNG_LC-1166,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,38.0,26.0,4.694444444444445,2,0,0,1,0,93.0,1
+SEER_BRCA_03674,reihanenamdari/breast-cancer,Breast Cancer,43.0,30.0,6.25,2,2,0,1,1,83.0,1
+ZKS_LUNG_LC-1245,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,32.0,7.111111111111111,2,0,0,1,0,80.0,0
+SEER_BRCA_03561,reihanenamdari/breast-cancer,Breast Cancer,38.0,15.0,1.5625,3,11,0,1,2,107.0,1
+METABRIC_BRCA_00123,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.89,25.0,4.340277777777779,3,0,0,1,1,114.23333329999998,0
+ZKS_LUNG_LC-1090,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,38.0,10.027777777777777,2,0,1,1,2,23.0,0
+SEER_BRCA_02504,reihanenamdari/breast-cancer,Breast Cancer,65.0,25.0,4.340277777777779,3,5,0,1,2,13.0,0
+METABRIC_BRCA_00904,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,83.01,22.0,3.3611111111111107,2,1,0,1,1,144.7,0
+ZKS_LUNG_LC-0075,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,69.0,33.06249999999999,2,0,1,1,3,5.0,0
+SEER_BRCA_01509,reihanenamdari/breast-cancer,Breast Cancer,45.0,25.0,4.340277777777779,2,1,0,1,1,96.0,1
+SEER_BRCA_01595,reihanenamdari/breast-cancer,Breast Cancer,56.0,18.0,2.25,2,1,0,1,1,102.0,1
+METABRIC_BRCA_05311,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,73.01,27.0,5.0625,2,0,0,1,1,57.66666667,0
+ZKS_LUNG_LC-0234,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,58.0,23.36111111111111,2,0,0,1,2,26.0,0
+SEER_BRCA_03171,reihanenamdari/breast-cancer,Breast Cancer,64.0,35.0,8.506944444444446,2,17,1,1,2,67.0,1
+SEER_BRCA_01611,reihanenamdari/breast-cancer,Breast Cancer,66.0,16.0,1.7777777777777777,3,1,0,1,1,83.0,1
+ZKS_LUNG_LC-1555,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,41.0,27.0,5.0625,2,0,0,1,1,48.0,0
+SEER_BRCA_03347,reihanenamdari/breast-cancer,Breast Cancer,41.0,23.0,3.6736111111111116,1,2,0,1,1,103.0,1
+SEER_BRCA_01497,reihanenamdari/breast-cancer,Breast Cancer,64.0,22.0,3.3611111111111107,2,2,0,1,1,79.0,1
+SEER_BRCA_02957,reihanenamdari/breast-cancer,Breast Cancer,39.0,63.0,27.5625,3,2,0,1,2,61.0,1
+ZKS_LUNG_LC-0318,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,80.0,44.44444444444444,2,0,1,0,3,5.0,0
+METABRIC_BRCA_05412,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,51.87,14.0,1.3611111111111112,2,0,0,1,0,220.2333333,1
+SEER_BRCA_01966,reihanenamdari/breast-cancer,Breast Cancer,51.0,35.0,8.506944444444446,2,5,0,1,2,52.0,0
+ZKS_LUNG_LC-1456,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,66.0,21.0,3.0624999999999996,2,0,0,1,0,85.0,0
+SEER_BRCA_00649,reihanenamdari/breast-cancer,Breast Cancer,36.0,45.0,14.0625,1,1,0,1,1,53.0,1
+ZKS_LUNG_LC-0601,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,24.0,4.000000000000001,2,0,0,1,0,66.0,0
+METABRIC_BRCA_03035,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,54.64,22.0,3.3611111111111107,2,0,0,1,0,260.7333333,1
+ZKS_LUNG_LC-0788,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,11.0,0.8402777777777777,2,0,0,1,0,93.0,1
+SEER_BRCA_03163,reihanenamdari/breast-cancer,Breast Cancer,61.0,9.0,0.5625,1,1,0,1,1,72.0,1
+ZKS_LUNG_LC-0423,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,57.0,22.5625,2,0,0,1,2,23.0,1
+ZKS_LUNG_LC-0215,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,15.0,1.5625,2,0,0,1,0,31.0,0
+ZKS_LUNG_LC-0992,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,20.0,2.7777777777777777,2,0,0,1,0,57.0,1
+SEER_BRCA_00621,reihanenamdari/breast-cancer,Breast Cancer,49.0,12.0,1.0000000000000002,2,1,0,1,1,57.0,1
+ZKS_LUNG_LC-1874,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,91.0,57.50694444444444,2,0,1,1,3,8.0,0
+METABRIC_BRCA_00014,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.45,10.0,0.6944444444444444,2,1,0,1,1,164.33333330000002,1
+SEER_BRCA_03482,reihanenamdari/breast-cancer,Breast Cancer,59.0,18.0,2.25,2,1,0,1,1,88.0,1
+SEER_BRCA_02295,reihanenamdari/breast-cancer,Breast Cancer,50.0,50.0,17.361111111111114,2,4,0,1,2,74.0,1
+SEER_BRCA_01991,reihanenamdari/breast-cancer,Breast Cancer,62.0,80.0,44.44444444444444,3,15,0,1,2,69.0,1
+SEER_BRCA_03129,reihanenamdari/breast-cancer,Breast Cancer,43.0,20.0,2.7777777777777777,3,2,0,1,1,59.0,1
+SEER_BRCA_03715,reihanenamdari/breast-cancer,Breast Cancer,47.0,30.0,6.25,3,1,0,1,1,85.0,1
+SEER_BRCA_02958,reihanenamdari/breast-cancer,Breast Cancer,48.0,25.0,4.340277777777779,3,4,0,1,2,62.0,1
+ZKS_LUNG_LC-0754,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,51.0,18.062499999999996,2,0,1,1,3,7.0,0
+SEER_BRCA_00714,reihanenamdari/breast-cancer,Breast Cancer,67.0,18.0,2.25,2,1,0,1,1,65.0,1
+ZKS_LUNG_LC-1990,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,17.0,2.006944444444444,2,0,0,1,0,44.0,1
+SEER_BRCA_00792,reihanenamdari/breast-cancer,Breast Cancer,49.0,30.0,6.25,2,8,0,1,2,83.0,1
+ZKS_LUNG_LC-1956,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,57.0,22.5625,2,0,0,1,2,14.0,0
+SEER_BRCA_00130,reihanenamdari/breast-cancer,Breast Cancer,60.0,11.0,0.8402777777777777,2,1,0,1,1,50.0,1
+METABRIC_BRCA_04716,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,52.98,28.0,5.444444444444445,3,0,0,1,1,76.13333333,0
+ZKS_LUNG_LC-0817,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,68.0,27.0,5.0625,2,0,0,1,1,15.0,0
+ZKS_LUNG_LC-0673,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,43.0,12.840277777777779,2,0,0,1,1,40.0,0
+ZKS_LUNG_LC-1264,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,32.0,7.111111111111111,2,0,0,1,0,68.0,0
+METABRIC_BRCA_03060,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,65.69,36.0,9.0,3,1,0,1,1,44.6,0
+METABRIC_BRCA_04224,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,72.39,35.0,8.506944444444446,2,1,0,1,1,65.5,0
+SEER_BRCA_01618,reihanenamdari/breast-cancer,Breast Cancer,54.0,21.0,3.0624999999999996,2,1,0,1,1,72.0,1
+METABRIC_BRCA_00624,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,64.28,16.0,1.7777777777777777,2,1,0,1,1,64.03333333,1
+ZKS_LUNG_LC-1446,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,77.0,41.17361111111112,2,0,1,1,3,4.0,0
+SEER_BRCA_02706,reihanenamdari/breast-cancer,Breast Cancer,57.0,25.0,4.340277777777779,2,1,0,1,1,61.0,1
+METABRIC_BRCA_00901,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,68.19,33.0,7.562500000000001,3,3,0,1,1,136.16666669999998,1
+SEER_BRCA_00952,reihanenamdari/breast-cancer,Breast Cancer,50.0,12.0,1.0000000000000002,1,1,0,1,1,71.0,1
+SEER_BRCA_03081,reihanenamdari/breast-cancer,Breast Cancer,49.0,27.0,5.0625,1,22,1,1,2,14.0,0
+ZKS_LUNG_LC-0012,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,56.0,21.77777777777778,2,0,0,1,1,26.0,1
+SEER_BRCA_00934,reihanenamdari/breast-cancer,Breast Cancer,53.0,35.0,8.506944444444446,3,7,0,1,2,19.0,0
+ZKS_LUNG_LC-1323,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,14.0,1.3611111111111112,2,0,0,1,0,49.0,1
+SEER_BRCA_00149,reihanenamdari/breast-cancer,Breast Cancer,59.0,25.0,4.340277777777779,2,3,0,1,1,82.0,1
+SEER_BRCA_01403,reihanenamdari/breast-cancer,Breast Cancer,64.0,31.0,6.6736111111111125,1,1,0,1,1,67.0,1
+METABRIC_BRCA_00492,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.21,28.0,5.444444444444445,3,0,0,1,1,81.13333333,0
+METABRIC_BRCA_06237,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.62,20.0,2.7777777777777777,3,0,0,1,0,105.2,0
+ZKS_LUNG_LC-0530,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,74.0,58.0,23.36111111111111,2,0,0,1,1,41.0,1
+ZKS_LUNG_LC-0216,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,54.0,73.0,37.00694444444444,2,0,1,1,3,14.0,0
+ZKS_LUNG_LC-1088,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,50.0,21.0,3.0624999999999996,2,0,0,1,0,80.0,0
+SEER_BRCA_00033,reihanenamdari/breast-cancer,Breast Cancer,60.0,20.0,2.7777777777777777,2,3,0,1,1,62.0,1
+SEER_BRCA_01127,reihanenamdari/breast-cancer,Breast Cancer,63.0,65.0,29.340277777777775,2,37,0,1,2,86.0,1
+SEER_BRCA_01920,reihanenamdari/breast-cancer,Breast Cancer,43.0,25.0,4.340277777777779,2,9,0,1,2,68.0,1
+SEER_BRCA_01876,reihanenamdari/breast-cancer,Breast Cancer,50.0,35.0,8.506944444444446,1,5,0,1,2,52.0,1
+ZKS_LUNG_LC-1345,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,33.0,7.562500000000001,2,0,0,1,1,50.0,1
+SEER_BRCA_03247,reihanenamdari/breast-cancer,Breast Cancer,45.0,13.0,1.1736111111111112,4,1,0,1,1,93.0,1
+SEER_BRCA_03985,reihanenamdari/breast-cancer,Breast Cancer,55.0,30.0,6.25,3,2,0,1,1,85.0,1
+SEER_BRCA_00115,reihanenamdari/breast-cancer,Breast Cancer,53.0,19.0,2.506944444444444,2,3,0,1,1,52.0,1
+SEER_BRCA_03885,reihanenamdari/breast-cancer,Breast Cancer,54.0,25.0,4.340277777777779,2,3,0,1,1,66.0,1
+SEER_BRCA_01553,reihanenamdari/breast-cancer,Breast Cancer,52.0,48.0,16.000000000000004,2,6,0,1,2,33.0,0
+SEER_BRCA_01092,reihanenamdari/breast-cancer,Breast Cancer,57.0,14.0,1.3611111111111112,1,2,0,1,1,67.0,1
+SEER_BRCA_03215,reihanenamdari/breast-cancer,Breast Cancer,69.0,18.0,2.25,2,8,0,1,2,75.0,1
+SEER_BRCA_01572,reihanenamdari/breast-cancer,Breast Cancer,64.0,17.0,2.006944444444444,2,1,0,1,1,96.0,1
+ZKS_LUNG_LC-1645,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,57.0,22.5625,2,0,1,1,3,15.0,0
+METABRIC_BRCA_04749,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.57,22.0,3.3611111111111107,3,0,0,1,1,51.46666667,0
+ZKS_LUNG_LC-1396,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,52.0,18.77777777777778,2,0,0,1,2,34.0,1
+SEER_BRCA_03189,reihanenamdari/breast-cancer,Breast Cancer,52.0,90.0,56.25,2,7,1,1,2,43.0,0
+METABRIC_BRCA_04888,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.95,16.0,1.7777777777777777,3,0,0,1,0,230.5,1
+SEER_BRCA_00903,reihanenamdari/breast-cancer,Breast Cancer,58.0,30.0,6.25,2,2,0,1,1,100.0,1
+SEER_BRCA_02492,reihanenamdari/breast-cancer,Breast Cancer,58.0,46.0,14.694444444444446,2,9,0,1,2,95.0,1
+METABRIC_BRCA_03292,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.04,18.0,2.25,3,0,0,1,0,217.7666667,1
+ZKS_LUNG_LC-0004,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,70.0,34.027777777777786,2,0,1,1,3,9.0,0
+ZKS_LUNG_LC-0723,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,46.0,62.0,26.69444444444445,2,0,1,1,3,7.0,0
+SEER_BRCA_03888,reihanenamdari/breast-cancer,Breast Cancer,39.0,40.0,11.11111111111111,3,1,0,1,1,58.0,0
+SEER_BRCA_03951,reihanenamdari/breast-cancer,Breast Cancer,61.0,8.0,0.5,1,3,0,1,1,74.0,1
+SEER_BRCA_00695,reihanenamdari/breast-cancer,Breast Cancer,42.0,30.0,6.25,2,17,0,1,2,80.0,0
+SEER_BRCA_01602,reihanenamdari/breast-cancer,Breast Cancer,68.0,55.0,21.006944444444443,2,2,0,1,2,59.0,1
+METABRIC_BRCA_03453,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,51.36,35.0,8.506944444444446,3,1,0,1,1,32.83333333,0
+SEER_BRCA_00981,reihanenamdari/breast-cancer,Breast Cancer,46.0,60.0,25.0,2,6,0,1,2,81.0,1
+ZKS_LUNG_LC-0170,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,54.0,38.0,10.027777777777777,2,0,0,1,1,46.0,0
+SEER_BRCA_01405,reihanenamdari/breast-cancer,Breast Cancer,59.0,40.0,11.11111111111111,2,10,0,1,2,80.0,1
+SEER_BRCA_03278,reihanenamdari/breast-cancer,Breast Cancer,42.0,55.0,21.006944444444443,2,4,0,1,2,95.0,1
+ZKS_LUNG_LC-0900,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,68.0,32.11111111111111,2,0,1,0,3,6.0,0
+SEER_BRCA_01561,reihanenamdari/breast-cancer,Breast Cancer,68.0,50.0,17.361111111111114,3,14,0,1,2,10.0,0
+SEER_BRCA_01236,reihanenamdari/breast-cancer,Breast Cancer,53.0,31.0,6.6736111111111125,2,1,0,1,1,68.0,1
+SEER_BRCA_01957,reihanenamdari/breast-cancer,Breast Cancer,67.0,27.0,5.0625,2,1,0,1,1,56.0,1
+METABRIC_BRCA_03490,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,45.74,20.0,2.7777777777777777,2,0,0,1,0,102.4,0
+SEER_BRCA_00647,reihanenamdari/breast-cancer,Breast Cancer,52.0,15.0,1.5625,2,2,0,1,1,68.0,1
+SEER_BRCA_02189,reihanenamdari/breast-cancer,Breast Cancer,59.0,12.0,1.0000000000000002,2,1,0,1,1,76.0,1
+ZKS_LUNG_LC-0041,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,45.0,14.0625,2,0,0,1,2,12.0,0
+SEER_BRCA_01450,reihanenamdari/breast-cancer,Breast Cancer,40.0,15.0,1.5625,2,1,0,1,1,106.0,1
+SEER_BRCA_01727,reihanenamdari/breast-cancer,Breast Cancer,55.0,19.0,2.506944444444444,2,6,0,1,2,87.0,1
+ZKS_LUNG_LC-0683,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,26.0,4.694444444444445,2,0,0,1,0,66.0,1
+SEER_BRCA_01132,reihanenamdari/breast-cancer,Breast Cancer,64.0,21.0,3.0624999999999996,3,1,0,1,1,79.0,0
+SEER_BRCA_03834,reihanenamdari/breast-cancer,Breast Cancer,53.0,60.0,25.0,2,3,0,1,2,49.0,1
+SEER_BRCA_03360,reihanenamdari/breast-cancer,Breast Cancer,50.0,26.0,4.694444444444445,2,3,0,1,1,107.0,1
+SEER_BRCA_01216,reihanenamdari/breast-cancer,Breast Cancer,51.0,50.0,17.361111111111114,1,1,0,1,1,76.0,1
+SEER_BRCA_00049,reihanenamdari/breast-cancer,Breast Cancer,69.0,5.0,0.5,2,3,0,1,1,82.0,1
+ZKS_LUNG_LC-1969,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,39.0,10.562500000000002,2,0,1,1,2,6.0,0
+METABRIC_BRCA_05584,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.55,20.0,2.7777777777777777,3,0,0,1,0,91.1,0
+SEER_BRCA_00293,reihanenamdari/breast-cancer,Breast Cancer,43.0,34.0,8.027777777777777,3,6,0,1,2,95.0,1
+ZKS_LUNG_LC-1270,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,56.0,21.77777777777778,2,0,0,1,2,17.0,1
+ZKS_LUNG_LC-0890,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,66.0,30.250000000000004,2,0,0,1,2,12.0,0
+METABRIC_BRCA_02916,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,48.93,16.0,1.7777777777777777,1,0,0,1,0,266.9333333,1
+ZKS_LUNG_LC-1711,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,52.0,18.77777777777778,2,0,1,1,3,7.0,1
+SEER_BRCA_00075,reihanenamdari/breast-cancer,Breast Cancer,56.0,55.0,21.006944444444443,2,1,0,1,2,95.0,1
+METABRIC_BRCA_00646,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.06,33.0,7.562500000000001,2,6,0,1,1,15.16666667,0
+METABRIC_BRCA_05551,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.24,27.0,5.0625,3,0,0,1,1,182.2333333,1
+SEER_BRCA_01980,reihanenamdari/breast-cancer,Breast Cancer,48.0,18.0,2.25,2,2,0,1,1,61.0,1
+SEER_BRCA_03138,reihanenamdari/breast-cancer,Breast Cancer,60.0,30.0,6.25,2,1,0,1,1,79.0,1
+SEER_BRCA_03406,reihanenamdari/breast-cancer,Breast Cancer,63.0,21.0,3.0624999999999996,2,1,0,1,1,104.0,1
+SEER_BRCA_01246,reihanenamdari/breast-cancer,Breast Cancer,68.0,30.0,6.25,1,9,0,1,2,48.0,1
+METABRIC_BRCA_00201,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,49.5,20.0,2.7777777777777777,3,0,0,1,0,125.7,1
+METABRIC_BRCA_05326,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,79.26,48.0,16.000000000000004,1,0,0,1,1,96.2,0
+SEER_BRCA_02364,reihanenamdari/breast-cancer,Breast Cancer,55.0,39.0,10.562500000000002,2,5,0,1,2,56.0,1
+METABRIC_BRCA_03032,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,50.01,15.0,1.5625,1,0,0,1,0,250.1333333,1
+SEER_BRCA_02140,reihanenamdari/breast-cancer,Breast Cancer,51.0,36.0,9.0,2,1,0,1,1,65.0,1
+SEER_BRCA_02249,reihanenamdari/breast-cancer,Breast Cancer,48.0,35.0,8.506944444444446,2,1,0,1,1,80.0,1
+ZKS_LUNG_LC-0508,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,34.0,8.027777777777777,2,0,0,1,1,24.0,0
+SEER_BRCA_03751,reihanenamdari/breast-cancer,Breast Cancer,60.0,55.0,21.006944444444443,2,2,0,1,2,89.0,1
+SEER_BRCA_00077,reihanenamdari/breast-cancer,Breast Cancer,42.0,50.0,17.361111111111114,2,1,0,1,1,106.0,1
+SEER_BRCA_03280,reihanenamdari/breast-cancer,Breast Cancer,41.0,13.0,1.1736111111111112,2,6,0,1,2,104.0,1
+SEER_BRCA_01660,reihanenamdari/breast-cancer,Breast Cancer,49.0,15.0,1.5625,2,3,0,1,1,71.0,1
+SEER_BRCA_03425,reihanenamdari/breast-cancer,Breast Cancer,67.0,29.0,5.840277777777778,2,1,0,1,1,90.0,1
+SEER_BRCA_02115,reihanenamdari/breast-cancer,Breast Cancer,66.0,22.0,3.3611111111111107,2,1,0,1,1,80.0,1
+METABRIC_BRCA_00621,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.04,30.0,6.25,2,1,0,1,1,33.56666667,1
+METABRIC_BRCA_03748,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,51.01,15.0,1.5625,3,0,0,1,0,228.0,1
+SEER_BRCA_01952,reihanenamdari/breast-cancer,Breast Cancer,65.0,15.0,1.5625,2,2,0,1,1,59.0,1
+METABRIC_BRCA_04633,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.03,25.0,4.340277777777779,3,2,0,1,1,318.2,1
+METABRIC_BRCA_04930,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,62.43,30.0,6.25,3,2,0,1,1,58.43333333,1
+METABRIC_BRCA_05073,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.87,50.0,17.361111111111114,2,0,0,1,1,194.16666669999998,0
+SEER_BRCA_01018,reihanenamdari/breast-cancer,Breast Cancer,64.0,35.0,8.506944444444446,2,3,0,1,1,70.0,1
+ZKS_LUNG_LC-0707,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,13.0,1.1736111111111112,2,0,0,1,0,77.0,1
+SEER_BRCA_00571,reihanenamdari/breast-cancer,Breast Cancer,49.0,42.0,12.249999999999998,3,9,1,1,2,60.0,0
+SEER_BRCA_00652,reihanenamdari/breast-cancer,Breast Cancer,65.0,11.0,0.8402777777777777,2,2,0,1,1,89.0,1
+SEER_BRCA_00472,reihanenamdari/breast-cancer,Breast Cancer,46.0,35.0,8.506944444444446,3,8,0,1,2,80.0,1
+SEER_BRCA_01171,reihanenamdari/breast-cancer,Breast Cancer,41.0,19.0,2.506944444444444,2,1,0,1,1,89.0,1
+ZKS_LUNG_LC-1747,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,31.0,6.6736111111111125,2,0,0,1,1,26.0,1
+SEER_BRCA_01061,reihanenamdari/breast-cancer,Breast Cancer,62.0,32.0,7.111111111111111,2,8,0,1,2,93.0,0
+SEER_BRCA_03547,reihanenamdari/breast-cancer,Breast Cancer,61.0,17.0,2.006944444444444,3,8,0,1,2,63.0,1
+METABRIC_BRCA_00344,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.75,29.0,5.840277777777778,2,2,0,1,1,152.93333330000002,1
+METABRIC_BRCA_05348,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,41.27,15.0,1.5625,3,1,0,1,1,169.66666669999998,1
+METABRIC_BRCA_00135,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,74.09,35.0,8.506944444444446,3,1,0,1,1,116.63333329999999,1
+SEER_BRCA_02081,reihanenamdari/breast-cancer,Breast Cancer,64.0,20.0,2.7777777777777777,1,1,0,1,1,83.0,1
+SEER_BRCA_01729,reihanenamdari/breast-cancer,Breast Cancer,52.0,23.0,3.6736111111111116,2,1,0,1,1,56.0,1
+SEER_BRCA_01756,reihanenamdari/breast-cancer,Breast Cancer,53.0,15.0,1.5625,2,2,0,1,1,72.0,1
+ZKS_LUNG_LC-0489,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,37.0,9.506944444444446,2,0,0,1,2,18.0,0
+SEER_BRCA_00502,reihanenamdari/breast-cancer,Breast Cancer,53.0,9.0,0.5625,2,2,0,1,1,107.0,1
+ZKS_LUNG_LC-1144,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,40.0,66.0,30.250000000000004,2,0,1,1,3,11.0,0
+ZKS_LUNG_LC-0953,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,74.0,52.0,18.77777777777778,2,0,0,1,2,10.0,1
+SEER_BRCA_02503,reihanenamdari/breast-cancer,Breast Cancer,51.0,16.0,1.7777777777777777,3,5,0,1,2,48.0,1
+SEER_BRCA_03051,reihanenamdari/breast-cancer,Breast Cancer,50.0,45.0,14.0625,2,8,0,1,2,18.0,0
+SEER_BRCA_00538,reihanenamdari/breast-cancer,Breast Cancer,42.0,19.0,2.506944444444444,2,1,0,1,1,102.0,1
+METABRIC_BRCA_02932,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.1,18.0,2.25,3,0,0,1,0,108.43333329999999,1
+SEER_BRCA_00618,reihanenamdari/breast-cancer,Breast Cancer,60.0,25.0,4.340277777777779,2,1,0,1,1,103.0,1
+METABRIC_BRCA_00372,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,39.86,18.0,2.25,3,0,0,1,0,62.76666667,0
+ZKS_LUNG_LC-1085,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,57.0,56.0,21.77777777777778,2,0,1,1,3,3.0,0
+SEER_BRCA_00917,reihanenamdari/breast-cancer,Breast Cancer,66.0,14.0,1.3611111111111112,2,1,0,1,1,92.0,1
+ZKS_LUNG_LC-0626,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,81.0,75.0,39.0625,2,0,0,1,2,12.0,1
+SEER_BRCA_03742,reihanenamdari/breast-cancer,Breast Cancer,69.0,17.0,2.006944444444444,1,2,0,1,1,84.0,1
+ZKS_LUNG_LC-1807,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,47.0,42.0,12.249999999999998,2,0,0,1,2,19.0,1
+METABRIC_BRCA_00485,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.78,50.0,17.361111111111114,3,7,0,1,2,36.76666667,0
+SEER_BRCA_02028,reihanenamdari/breast-cancer,Breast Cancer,63.0,20.0,2.7777777777777777,3,1,0,1,1,65.0,1
+SEER_BRCA_00168,reihanenamdari/breast-cancer,Breast Cancer,48.0,37.0,9.506944444444446,2,1,0,1,1,51.0,1
+METABRIC_BRCA_03476,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,68.59,17.0,2.006944444444444,3,0,0,1,0,159.06666669999998,0
+ZKS_LUNG_LC-1756,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,46.0,29.0,5.840277777777778,2,0,0,1,0,67.0,1
+ZKS_LUNG_LC-1866,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,23.0,3.6736111111111116,2,0,0,1,0,78.0,1
+SEER_BRCA_00988,reihanenamdari/breast-cancer,Breast Cancer,53.0,24.0,4.000000000000001,2,37,1,1,2,73.0,1
+SEER_BRCA_02234,reihanenamdari/breast-cancer,Breast Cancer,56.0,25.0,4.340277777777779,2,4,0,1,2,75.0,1
+ZKS_LUNG_LC-0743,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,85.0,50.173611111111114,2,0,1,1,3,6.0,0
+SEER_BRCA_03410,reihanenamdari/breast-cancer,Breast Cancer,58.0,15.0,1.5625,2,1,0,1,1,14.0,0
+SEER_BRCA_04005,reihanenamdari/breast-cancer,Breast Cancer,41.0,35.0,8.506944444444446,3,2,0,1,1,66.0,1
+SEER_BRCA_02200,reihanenamdari/breast-cancer,Breast Cancer,64.0,14.0,1.3611111111111112,2,1,0,1,1,93.0,1
+SEER_BRCA_02822,reihanenamdari/breast-cancer,Breast Cancer,48.0,14.0,1.3611111111111112,2,1,0,1,1,80.0,1
+SEER_BRCA_02388,reihanenamdari/breast-cancer,Breast Cancer,55.0,18.0,2.25,2,7,0,1,2,13.0,0
+SEER_BRCA_00945,reihanenamdari/breast-cancer,Breast Cancer,43.0,42.0,12.249999999999998,2,2,0,1,1,44.0,1
+ZKS_LUNG_LC-1817,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,23.0,3.6736111111111116,2,0,0,1,0,39.0,0
+ZKS_LUNG_LC-0263,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,69.0,5.0,0.5,2,0,0,1,0,70.0,1
+METABRIC_BRCA_04339,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,74.98,20.0,2.7777777777777777,2,0,0,1,0,173.6,0
+SEER_BRCA_01652,reihanenamdari/breast-cancer,Breast Cancer,45.0,22.0,3.3611111111111107,2,1,0,1,1,49.0,1
+SEER_BRCA_03881,reihanenamdari/breast-cancer,Breast Cancer,69.0,33.0,7.562500000000001,1,19,0,1,2,76.0,1
+ZKS_LUNG_LC-0467,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,52.0,18.77777777777778,2,0,0,1,1,50.0,1
+ZKS_LUNG_LC-1414,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,79.0,55.0,21.006944444444443,2,0,0,1,2,11.0,0
+ZKS_LUNG_LC-1112,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,24.0,4.000000000000001,2,0,0,1,1,36.0,1
+ZKS_LUNG_LC-0663,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,37.0,9.506944444444446,2,0,0,1,2,11.0,1
+METABRIC_BRCA_05271,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,58.25,40.0,11.11111111111111,2,0,0,1,1,167.5,1
+SEER_BRCA_01226,reihanenamdari/breast-cancer,Breast Cancer,41.0,33.0,7.562500000000001,2,1,0,1,1,62.0,1
+ZKS_LUNG_LC-1581,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,28.0,5.444444444444445,2,0,0,1,0,71.0,0
+ZKS_LUNG_LC-1081,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,86.0,51.361111111111114,2,0,1,0,3,7.0,0
+ZKS_LUNG_LC-1620,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,45.0,50.0,17.361111111111114,2,0,0,1,1,16.0,1
+SEER_BRCA_03813,reihanenamdari/breast-cancer,Breast Cancer,41.0,15.0,1.5625,2,1,0,1,1,94.0,1
+ZKS_LUNG_LC-1767,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,52.0,18.77777777777778,2,0,0,1,2,23.0,0
+SEER_BRCA_00512,reihanenamdari/breast-cancer,Breast Cancer,55.0,10.0,0.6944444444444444,1,2,0,1,1,100.0,1
+METABRIC_BRCA_04950,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.99,30.0,6.25,3,12,0,1,1,150.6,0
+SEER_BRCA_01628,reihanenamdari/breast-cancer,Breast Cancer,54.0,25.0,4.340277777777779,2,1,0,1,1,91.0,1
+SEER_BRCA_02046,reihanenamdari/breast-cancer,Breast Cancer,47.0,23.0,3.6736111111111116,2,3,0,1,1,65.0,1
+SEER_BRCA_00143,reihanenamdari/breast-cancer,Breast Cancer,62.0,38.0,10.027777777777777,2,3,0,1,1,42.0,0
+SEER_BRCA_02797,reihanenamdari/breast-cancer,Breast Cancer,61.0,49.0,16.67361111111111,3,5,0,1,1,57.0,1
+SEER_BRCA_02922,reihanenamdari/breast-cancer,Breast Cancer,53.0,18.0,2.25,2,1,0,1,1,38.0,1
+SEER_BRCA_00133,reihanenamdari/breast-cancer,Breast Cancer,50.0,20.0,2.7777777777777777,2,1,0,1,1,87.0,1
+SEER_BRCA_03285,reihanenamdari/breast-cancer,Breast Cancer,54.0,31.0,6.6736111111111125,3,9,0,1,2,23.0,0
+SEER_BRCA_01269,reihanenamdari/breast-cancer,Breast Cancer,63.0,18.0,2.25,2,1,0,1,1,87.0,1
+ZKS_LUNG_LC-1702,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,90.0,56.25,2,0,1,1,3,5.0,1
+ZKS_LUNG_LC-1688,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,70.0,34.027777777777786,2,0,1,0,3,10.0,0
+SEER_BRCA_00436,reihanenamdari/breast-cancer,Breast Cancer,61.0,8.0,0.5,2,1,0,1,1,98.0,1
+SEER_BRCA_00047,reihanenamdari/breast-cancer,Breast Cancer,62.0,15.0,1.5625,2,1,0,1,1,59.0,1
+SEER_BRCA_00065,reihanenamdari/breast-cancer,Breast Cancer,46.0,15.0,1.5625,3,1,0,1,1,106.0,1
+SEER_BRCA_03797,reihanenamdari/breast-cancer,Breast Cancer,66.0,30.0,6.25,2,7,0,1,2,78.0,1
+METABRIC_BRCA_04627,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,55.65,20.0,2.7777777777777777,3,9,0,1,1,186.6333333,0
+SEER_BRCA_02163,reihanenamdari/breast-cancer,Breast Cancer,48.0,61.0,25.840277777777775,1,3,0,1,2,54.0,1
+SEER_BRCA_00642,reihanenamdari/breast-cancer,Breast Cancer,46.0,20.0,2.7777777777777777,1,9,0,1,2,59.0,1
+METABRIC_BRCA_05118,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,72.14,12.0,1.0000000000000002,2,0,0,1,0,211.7333333,1
+SEER_BRCA_02286,reihanenamdari/breast-cancer,Breast Cancer,33.0,20.0,2.7777777777777777,3,26,0,1,2,99.0,1
+SEER_BRCA_01886,reihanenamdari/breast-cancer,Breast Cancer,45.0,74.0,38.027777777777786,2,5,0,1,2,84.0,1
+SEER_BRCA_02867,reihanenamdari/breast-cancer,Breast Cancer,48.0,12.0,1.0000000000000002,1,1,0,1,1,49.0,1
+SEER_BRCA_03905,reihanenamdari/breast-cancer,Breast Cancer,62.0,25.0,4.340277777777779,2,5,0,1,2,63.0,0
+SEER_BRCA_02269,reihanenamdari/breast-cancer,Breast Cancer,44.0,50.0,17.361111111111114,2,8,0,1,2,96.0,1
+SEER_BRCA_01804,reihanenamdari/breast-cancer,Breast Cancer,61.0,25.0,4.340277777777779,2,5,0,1,1,81.0,1
+SEER_BRCA_02937,reihanenamdari/breast-cancer,Breast Cancer,57.0,25.0,4.340277777777779,3,1,0,1,1,54.0,1
+SEER_BRCA_00076,reihanenamdari/breast-cancer,Breast Cancer,66.0,25.0,4.340277777777779,2,4,0,1,2,79.0,1
+METABRIC_BRCA_05225,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,68.01,30.0,6.25,3,0,0,1,1,43.26666667,0
+METABRIC_BRCA_05543,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,79.11,40.0,11.11111111111111,3,0,0,1,1,34.43333333,0
+SEER_BRCA_03064,reihanenamdari/breast-cancer,Breast Cancer,53.0,12.0,1.0000000000000002,3,1,0,1,1,107.0,1
+SEER_BRCA_02964,reihanenamdari/breast-cancer,Breast Cancer,38.0,25.0,4.340277777777779,3,1,0,1,1,61.0,1
+SEER_BRCA_01217,reihanenamdari/breast-cancer,Breast Cancer,69.0,30.0,6.25,2,2,0,1,1,98.0,1
+SEER_BRCA_01202,reihanenamdari/breast-cancer,Breast Cancer,64.0,23.0,3.6736111111111116,3,2,0,1,1,88.0,1
+ZKS_LUNG_LC-0440,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,57.0,62.0,26.69444444444445,2,0,0,1,2,16.0,1
+METABRIC_BRCA_00459,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.09,34.0,8.027777777777777,3,2,0,1,2,35.6,0
+ZKS_LUNG_LC-1757,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,42.0,69.0,33.06249999999999,2,0,0,1,2,27.0,0
+SEER_BRCA_01195,reihanenamdari/breast-cancer,Breast Cancer,43.0,120.0,65.0,3,9,0,1,2,82.0,1
+ZKS_LUNG_LC-0339,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,54.0,56.0,21.77777777777778,2,0,1,1,2,8.0,0
+METABRIC_BRCA_00644,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,71.06,30.0,6.25,2,5,0,1,2,93.3,1
+METABRIC_BRCA_00460,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,81.44,22.0,3.3611111111111107,2,0,0,1,1,114.0,0
+SEER_BRCA_03252,reihanenamdari/breast-cancer,Breast Cancer,58.0,80.0,44.44444444444444,2,7,0,1,2,36.0,0
+SEER_BRCA_03879,reihanenamdari/breast-cancer,Breast Cancer,69.0,13.0,1.1736111111111112,2,13,0,1,2,89.0,1
+SEER_BRCA_01945,reihanenamdari/breast-cancer,Breast Cancer,50.0,60.0,25.0,3,2,0,1,2,30.0,0
+ZKS_LUNG_LC-1516,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,52.0,18.77777777777778,2,0,0,1,2,18.0,0
+SEER_BRCA_00390,reihanenamdari/breast-cancer,Breast Cancer,40.0,25.0,4.340277777777779,3,17,0,1,2,76.0,1
+SEER_BRCA_00451,reihanenamdari/breast-cancer,Breast Cancer,62.0,21.0,3.0624999999999996,2,1,0,1,1,60.0,1
+ZKS_LUNG_LC-1025,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,84.0,5.0,0.5,2,0,0,1,0,55.0,1
+METABRIC_BRCA_04710,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,77.12,19.0,2.506944444444444,3,0,0,1,0,57.66666667,1
+SEER_BRCA_01112,reihanenamdari/breast-cancer,Breast Cancer,60.0,16.0,1.7777777777777777,3,3,0,1,1,62.0,1
+ZKS_LUNG_LC-0456,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,37.0,9.506944444444446,2,0,0,1,2,20.0,0
+METABRIC_BRCA_05440,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,49.05,18.0,2.25,3,1,0,1,1,196.6333333,1
+SEER_BRCA_03430,reihanenamdari/breast-cancer,Breast Cancer,65.0,23.0,3.6736111111111116,2,9,0,1,2,62.0,1
+METABRIC_BRCA_05097,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.33,22.0,3.3611111111111107,2,0,0,1,1,61.6,1
+SEER_BRCA_00521,reihanenamdari/breast-cancer,Breast Cancer,52.0,29.0,5.840277777777778,2,28,1,1,2,40.0,0
+SEER_BRCA_02616,reihanenamdari/breast-cancer,Breast Cancer,67.0,22.0,3.3611111111111107,2,8,0,1,2,93.0,1
+SEER_BRCA_01359,reihanenamdari/breast-cancer,Breast Cancer,54.0,19.0,2.506944444444444,2,1,0,1,1,60.0,1
+SEER_BRCA_02191,reihanenamdari/breast-cancer,Breast Cancer,56.0,23.0,3.6736111111111116,3,1,0,1,1,59.0,0
+SEER_BRCA_00351,reihanenamdari/breast-cancer,Breast Cancer,54.0,31.0,6.6736111111111125,1,4,0,1,2,61.0,1
+SEER_BRCA_03351,reihanenamdari/breast-cancer,Breast Cancer,57.0,18.0,2.25,3,3,0,1,1,60.0,1
+ZKS_LUNG_LC-1784,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,16.0,1.7777777777777777,2,0,0,1,0,79.0,1
+SEER_BRCA_01621,reihanenamdari/breast-cancer,Breast Cancer,61.0,11.0,0.8402777777777777,3,1,0,1,1,67.0,1
+SEER_BRCA_02883,reihanenamdari/breast-cancer,Breast Cancer,49.0,15.0,1.5625,3,1,0,1,1,102.0,1
+SEER_BRCA_02315,reihanenamdari/breast-cancer,Breast Cancer,69.0,55.0,21.006944444444443,2,2,0,1,2,86.0,0
+SEER_BRCA_00935,reihanenamdari/breast-cancer,Breast Cancer,46.0,13.0,1.1736111111111112,3,3,0,1,1,95.0,1
+SEER_BRCA_01548,reihanenamdari/breast-cancer,Breast Cancer,38.0,34.0,8.027777777777777,2,1,0,1,1,88.0,1
+ZKS_LUNG_LC-0362,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,78.0,39.0,10.562500000000002,2,0,0,1,2,21.0,1
+ZKS_LUNG_LC-0078,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,45.0,14.0625,2,0,0,1,1,61.0,1
+METABRIC_BRCA_05377,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,35.14,45.0,14.0625,3,7,0,1,1,102.0,0
+ZKS_LUNG_LC-1907,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,43.0,12.840277777777779,2,0,0,1,2,18.0,1
+SEER_BRCA_02354,reihanenamdari/breast-cancer,Breast Cancer,69.0,85.0,50.173611111111114,2,1,0,1,2,68.0,1
+SEER_BRCA_01058,reihanenamdari/breast-cancer,Breast Cancer,65.0,18.0,2.25,2,1,0,1,1,83.0,1
+SEER_BRCA_01152,reihanenamdari/breast-cancer,Breast Cancer,49.0,16.0,1.7777777777777777,2,1,0,1,1,60.0,1
+SEER_BRCA_02194,reihanenamdari/breast-cancer,Breast Cancer,43.0,36.0,9.0,2,2,0,1,1,59.0,1
+SEER_BRCA_02021,reihanenamdari/breast-cancer,Breast Cancer,60.0,40.0,11.11111111111111,2,1,0,1,1,102.0,1
+ZKS_LUNG_LC-0093,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,45.0,47.0,15.340277777777779,2,0,0,1,1,20.0,0
+METABRIC_BRCA_05235,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.04,6.0,0.5,2,0,0,1,0,204.2,0
+SEER_BRCA_03705,reihanenamdari/breast-cancer,Breast Cancer,41.0,26.0,4.694444444444445,2,7,0,1,2,75.0,1
+METABRIC_BRCA_03396,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.29,25.0,4.340277777777779,3,3,0,1,1,226.7333333,1
+SEER_BRCA_00568,reihanenamdari/breast-cancer,Breast Cancer,56.0,60.0,25.0,3,13,0,1,2,76.0,1
+ZKS_LUNG_LC-1192,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,54.0,20.25,2,0,1,1,2,25.0,0
+ZKS_LUNG_LC-0555,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,68.0,23.0,3.6736111111111116,2,0,0,1,0,53.0,0
+SEER_BRCA_02457,reihanenamdari/breast-cancer,Breast Cancer,45.0,10.0,0.6944444444444444,2,1,0,1,2,60.0,1
+METABRIC_BRCA_00652,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.12,21.0,3.0624999999999996,3,1,0,1,1,96.63333333,0
+SEER_BRCA_00965,reihanenamdari/breast-cancer,Breast Cancer,63.0,33.0,7.562500000000001,2,3,0,1,1,63.0,1
+SEER_BRCA_02637,reihanenamdari/breast-cancer,Breast Cancer,60.0,75.0,39.0625,2,28,0,1,2,56.0,0
+ZKS_LUNG_LC-0290,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,14.0,1.3611111111111112,2,0,0,1,0,89.0,1
+SEER_BRCA_00308,reihanenamdari/breast-cancer,Breast Cancer,52.0,30.0,6.25,2,1,0,1,1,81.0,1
+ZKS_LUNG_LC-0767,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,47.0,38.0,10.027777777777777,2,0,0,1,0,77.0,0
+METABRIC_BRCA_03295,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.42,25.0,4.340277777777779,3,0,0,1,0,158.5333333,0
+SEER_BRCA_03780,reihanenamdari/breast-cancer,Breast Cancer,37.0,7.0,0.5,2,2,0,1,1,75.0,1
+SEER_BRCA_02237,reihanenamdari/breast-cancer,Breast Cancer,47.0,32.0,7.111111111111111,3,12,0,1,2,99.0,0
+ZKS_LUNG_LC-0442,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,69.0,27.0,5.0625,2,0,0,1,0,74.0,0
+SEER_BRCA_01180,reihanenamdari/breast-cancer,Breast Cancer,45.0,11.0,0.8402777777777777,2,3,0,1,1,76.0,1
+SEER_BRCA_00807,reihanenamdari/breast-cancer,Breast Cancer,61.0,31.0,6.6736111111111125,2,3,0,1,1,99.0,1
+SEER_BRCA_00413,reihanenamdari/breast-cancer,Breast Cancer,47.0,18.0,2.25,3,1,0,1,1,45.0,0
+SEER_BRCA_02513,reihanenamdari/breast-cancer,Breast Cancer,49.0,20.0,2.7777777777777777,2,5,0,1,2,65.0,1
+ZKS_LUNG_LC-0377,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,89.0,30.0,6.25,2,0,0,1,1,34.0,0
+METABRIC_BRCA_03797,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,68.72,24.0,4.000000000000001,2,0,0,1,0,228.33333330000002,1
+SEER_BRCA_00230,reihanenamdari/breast-cancer,Breast Cancer,55.0,21.0,3.0624999999999996,2,1,0,1,1,90.0,1
+SEER_BRCA_02224,reihanenamdari/breast-cancer,Breast Cancer,61.0,29.0,5.840277777777778,3,1,0,1,1,52.0,1
+METABRIC_BRCA_06100,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,53.45,30.0,6.25,2,2,0,1,2,10.06666667,0
+METABRIC_BRCA_06189,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.25,42.0,12.249999999999998,2,0,0,1,1,240.2,1
+ZKS_LUNG_LC-0084,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,69.0,30.0,6.25,2,0,0,1,2,5.0,0
+SEER_BRCA_03515,reihanenamdari/breast-cancer,Breast Cancer,65.0,13.0,1.1736111111111112,1,1,0,1,1,54.0,1
+ZKS_LUNG_LC-1115,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,66.0,17.0,2.006944444444444,2,0,0,1,0,42.0,1
+ZKS_LUNG_LC-1697,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,40.0,77.0,41.17361111111112,2,0,0,1,2,20.0,0
+SEER_BRCA_03833,reihanenamdari/breast-cancer,Breast Cancer,52.0,40.0,11.11111111111111,2,9,0,1,2,102.0,1
+ZKS_LUNG_LC-0528,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,52.0,18.77777777777778,2,0,0,1,2,15.0,0
+METABRIC_BRCA_04381,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.75,20.0,2.7777777777777777,1,3,0,1,1,61.46666667,0
+SEER_BRCA_03270,reihanenamdari/breast-cancer,Breast Cancer,55.0,17.0,2.006944444444444,1,2,0,1,1,80.0,1
+SEER_BRCA_00507,reihanenamdari/breast-cancer,Breast Cancer,66.0,16.0,1.7777777777777777,2,2,0,1,1,97.0,1
+ZKS_LUNG_LC-0910,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,26.0,4.694444444444445,2,0,0,1,0,51.0,1
+SEER_BRCA_03230,reihanenamdari/breast-cancer,Breast Cancer,47.0,100.0,65.0,3,1,0,1,2,91.0,1
+ZKS_LUNG_LC-0549,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,66.0,73.0,37.00694444444444,2,0,1,1,3,12.0,0
+SEER_BRCA_01701,reihanenamdari/breast-cancer,Breast Cancer,59.0,70.0,34.027777777777786,2,1,0,1,2,4.0,0
+SEER_BRCA_00478,reihanenamdari/breast-cancer,Breast Cancer,57.0,21.0,3.0624999999999996,1,6,0,1,2,66.0,1
+SEER_BRCA_01734,reihanenamdari/breast-cancer,Breast Cancer,66.0,8.0,0.5,1,1,0,1,1,103.0,1
+SEER_BRCA_02881,reihanenamdari/breast-cancer,Breast Cancer,69.0,80.0,44.44444444444444,2,23,0,1,2,93.0,0
+SEER_BRCA_01456,reihanenamdari/breast-cancer,Breast Cancer,67.0,12.0,1.0000000000000002,2,1,0,1,1,40.0,0
+METABRIC_BRCA_00575,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,48.1,55.0,21.006944444444443,2,4,0,1,2,128.5666667,1
+SEER_BRCA_03437,reihanenamdari/breast-cancer,Breast Cancer,51.0,30.0,6.25,3,4,0,1,2,81.0,1
+SEER_BRCA_02715,reihanenamdari/breast-cancer,Breast Cancer,53.0,70.0,34.027777777777786,2,4,0,1,2,89.0,1
+ZKS_LUNG_LC-0103,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,7.0,0.5,2,0,0,1,0,60.0,0
+SEER_BRCA_02344,reihanenamdari/breast-cancer,Breast Cancer,42.0,35.0,8.506944444444446,3,1,0,1,1,100.0,1
+ZKS_LUNG_LC-1205,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,54.0,20.25,2,0,0,1,2,15.0,0
+ZKS_LUNG_LC-1637,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,80.0,62.0,26.69444444444445,2,0,1,1,3,17.0,0
+METABRIC_BRCA_05204,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.91,24.0,4.000000000000001,2,3,0,1,1,191.93333330000002,0
+SEER_BRCA_00330,reihanenamdari/breast-cancer,Breast Cancer,47.0,35.0,8.506944444444446,3,1,0,1,1,100.0,1
+SEER_BRCA_01627,reihanenamdari/breast-cancer,Breast Cancer,42.0,45.0,14.0625,3,17,1,1,2,31.0,0
+ZKS_LUNG_LC-0289,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,79.0,43.34027777777777,2,0,1,1,2,23.0,0
+SEER_BRCA_00535,reihanenamdari/breast-cancer,Breast Cancer,55.0,1.0,0.5,2,1,0,1,1,87.0,1
+SEER_BRCA_01244,reihanenamdari/breast-cancer,Breast Cancer,65.0,21.0,3.0624999999999996,2,6,0,1,2,72.0,0
+METABRIC_BRCA_03866,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,54.29,12.0,1.0000000000000002,3,0,0,1,0,225.5,1
+SEER_BRCA_03803,reihanenamdari/breast-cancer,Breast Cancer,39.0,44.0,13.444444444444443,2,2,0,1,1,57.0,1
+SEER_BRCA_01882,reihanenamdari/breast-cancer,Breast Cancer,64.0,35.0,8.506944444444446,1,11,0,1,2,72.0,1
+SEER_BRCA_03956,reihanenamdari/breast-cancer,Breast Cancer,39.0,15.0,1.5625,2,2,0,1,1,67.0,1
+ZKS_LUNG_LC-1350,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,62.0,26.69444444444445,2,0,0,1,1,39.0,1
+METABRIC_BRCA_00008,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.97,40.0,11.11111111111111,3,8,0,1,1,41.36666667,0
+ZKS_LUNG_LC-0344,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,89.0,55.00694444444445,2,0,1,1,3,17.0,0
+SEER_BRCA_01909,reihanenamdari/breast-cancer,Breast Cancer,65.0,35.0,8.506944444444446,3,4,0,1,2,53.0,1
+ZKS_LUNG_LC-0546,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,17.0,2.006944444444444,2,0,0,1,0,57.0,1
+METABRIC_BRCA_00341,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,67.01,26.0,4.694444444444445,2,3,0,1,1,173.9,0
+SEER_BRCA_02851,reihanenamdari/breast-cancer,Breast Cancer,65.0,32.0,7.111111111111111,3,4,0,1,2,43.0,0
+ZKS_LUNG_LC-0139,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,74.0,80.0,44.44444444444444,2,0,1,1,3,9.0,0
+SEER_BRCA_00020,reihanenamdari/breast-cancer,Breast Cancer,48.0,30.0,6.25,1,2,0,1,1,81.0,1
+ZKS_LUNG_LC-1769,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,68.0,48.0,16.000000000000004,2,0,0,1,1,43.0,0
+ZKS_LUNG_LC-0260,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,66.0,41.0,11.67361111111111,2,0,0,1,2,24.0,0
+SEER_BRCA_00843,reihanenamdari/breast-cancer,Breast Cancer,61.0,18.0,2.25,2,1,0,1,2,99.0,1
+SEER_BRCA_02366,reihanenamdari/breast-cancer,Breast Cancer,58.0,76.0,40.11111111111111,2,3,1,1,2,49.0,1
+SEER_BRCA_00494,reihanenamdari/breast-cancer,Breast Cancer,41.0,12.0,1.0000000000000002,1,2,0,1,1,95.0,1
+METABRIC_BRCA_05315,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,52.13,80.0,44.44444444444444,3,16,0,1,2,43.03333333,0
+ZKS_LUNG_LC-1930,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,63.0,27.5625,2,0,0,1,2,11.0,0
+METABRIC_BRCA_06225,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,68.43,16.0,1.7777777777777777,2,0,0,1,0,117.86666670000001,1
+SEER_BRCA_01228,reihanenamdari/breast-cancer,Breast Cancer,68.0,19.0,2.506944444444444,2,1,0,1,1,98.0,1
+SEER_BRCA_02124,reihanenamdari/breast-cancer,Breast Cancer,49.0,21.0,3.0624999999999996,3,2,0,1,1,101.0,1
+ZKS_LUNG_LC-1327,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,26.0,4.694444444444445,2,0,0,1,1,28.0,0
+SEER_BRCA_02252,reihanenamdari/breast-cancer,Breast Cancer,38.0,27.0,5.0625,3,2,0,1,1,55.0,1
+METABRIC_BRCA_02790,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,47.03,25.0,4.340277777777779,2,0,0,1,0,116.93333329999999,1
+SEER_BRCA_03415,reihanenamdari/breast-cancer,Breast Cancer,46.0,30.0,6.25,2,2,0,1,1,80.0,1
+SEER_BRCA_01303,reihanenamdari/breast-cancer,Breast Cancer,55.0,11.0,0.8402777777777777,2,2,0,1,1,71.0,1
+ZKS_LUNG_LC-1715,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,14.0,1.3611111111111112,2,0,0,1,0,69.0,1
+ZKS_LUNG_LC-1562,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,26.0,4.694444444444445,2,0,0,1,1,33.0,0
+SEER_BRCA_01556,reihanenamdari/breast-cancer,Breast Cancer,41.0,25.0,4.340277777777779,3,8,0,1,2,84.0,1
+METABRIC_BRCA_00613,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.2,60.0,25.0,2,0,0,1,2,48.8,1
+SEER_BRCA_01592,reihanenamdari/breast-cancer,Breast Cancer,66.0,18.0,2.25,2,3,0,1,1,49.0,1
+SEER_BRCA_01690,reihanenamdari/breast-cancer,Breast Cancer,56.0,10.0,0.6944444444444444,1,1,0,1,1,100.0,1
+METABRIC_BRCA_03303,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.96,20.0,2.7777777777777777,3,1,0,1,1,243.9,1
+ZKS_LUNG_LC-0719,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,50.0,17.361111111111114,2,0,0,1,2,8.0,0
+ZKS_LUNG_LC-1717,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,78.0,42.25000000000001,2,0,1,1,3,1.0,0
+SEER_BRCA_01177,reihanenamdari/breast-cancer,Breast Cancer,49.0,60.0,25.0,3,3,1,1,2,53.0,0
+SEER_BRCA_00257,reihanenamdari/breast-cancer,Breast Cancer,63.0,13.0,1.1736111111111112,2,1,0,1,1,58.0,1
+SEER_BRCA_01452,reihanenamdari/breast-cancer,Breast Cancer,57.0,60.0,25.0,2,4,0,1,2,41.0,1
+SEER_BRCA_01959,reihanenamdari/breast-cancer,Breast Cancer,61.0,8.0,0.5,3,3,0,1,1,94.0,1
+SEER_BRCA_02707,reihanenamdari/breast-cancer,Breast Cancer,44.0,17.0,2.006944444444444,2,1,0,1,1,66.0,1
+SEER_BRCA_01796,reihanenamdari/breast-cancer,Breast Cancer,38.0,21.0,3.0624999999999996,3,3,0,1,1,79.0,1
+SEER_BRCA_01280,reihanenamdari/breast-cancer,Breast Cancer,66.0,21.0,3.0624999999999996,1,1,0,1,1,57.0,1
+SEER_BRCA_03645,reihanenamdari/breast-cancer,Breast Cancer,55.0,55.0,21.006944444444443,2,26,0,1,2,95.0,1
+METABRIC_BRCA_00596,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,77.48,16.0,1.7777777777777777,2,0,0,1,0,107.1,0
+SEER_BRCA_02135,reihanenamdari/breast-cancer,Breast Cancer,40.0,35.0,8.506944444444446,1,16,1,1,2,18.0,1
+SEER_BRCA_03647,reihanenamdari/breast-cancer,Breast Cancer,39.0,30.0,6.25,2,3,0,1,1,33.0,1
+SEER_BRCA_00314,reihanenamdari/breast-cancer,Breast Cancer,48.0,20.0,2.7777777777777777,3,1,0,1,1,88.0,1
+SEER_BRCA_00774,reihanenamdari/breast-cancer,Breast Cancer,44.0,17.0,2.006944444444444,2,1,0,1,1,97.0,1
+ZKS_LUNG_LC-0971,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,17.0,2.006944444444444,2,0,0,1,0,31.0,0
+SEER_BRCA_01867,reihanenamdari/breast-cancer,Breast Cancer,49.0,51.0,18.062499999999996,3,1,0,1,2,61.0,1
+METABRIC_BRCA_03497,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,53.5,31.0,6.6736111111111125,3,5,0,1,2,15.5,0
+ZKS_LUNG_LC-0809,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,55.0,21.006944444444443,2,0,0,1,2,7.0,0
+ZKS_LUNG_LC-1571,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,74.0,26.0,4.694444444444445,2,0,0,1,1,52.0,0
+ZKS_LUNG_LC-0770,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,47.0,8.0,0.5,2,0,0,1,0,57.0,1
+ZKS_LUNG_LC-0615,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,85.0,50.173611111111114,2,0,1,1,3,3.0,0
+METABRIC_BRCA_00603,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,79.52,21.0,3.0624999999999996,2,1,0,1,1,121.96666670000002,1
+SEER_BRCA_00794,reihanenamdari/breast-cancer,Breast Cancer,60.0,10.0,0.6944444444444444,2,1,0,1,1,80.0,1
+SEER_BRCA_01133,reihanenamdari/breast-cancer,Breast Cancer,57.0,10.0,0.6944444444444444,2,2,0,1,1,58.0,1
+METABRIC_BRCA_03092,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.73,38.0,10.027777777777777,3,2,0,1,1,152.33333330000002,0
+ZKS_LUNG_LC-1404,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,36.0,9.0,2,0,0,1,1,30.0,0
+ZKS_LUNG_LC-1750,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,69.0,55.0,21.006944444444443,2,0,0,1,1,48.0,1
+ZKS_LUNG_LC-0068,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,44.0,13.444444444444443,2,0,0,1,2,16.0,0
+ZKS_LUNG_LC-0298,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,18.0,2.25,2,0,0,1,0,74.0,1
+SEER_BRCA_00739,reihanenamdari/breast-cancer,Breast Cancer,49.0,140.0,65.0,2,2,0,1,2,48.0,1
+SEER_BRCA_02647,reihanenamdari/breast-cancer,Breast Cancer,50.0,18.0,2.25,3,5,0,1,2,49.0,1
+SEER_BRCA_04018,reihanenamdari/breast-cancer,Breast Cancer,62.0,9.0,0.5625,2,1,0,1,1,49.0,1
+SEER_BRCA_01273,reihanenamdari/breast-cancer,Breast Cancer,59.0,60.0,25.0,1,1,0,1,2,85.0,1
+ZKS_LUNG_LC-0417,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,51.0,18.062499999999996,2,0,0,1,2,11.0,0
+ZKS_LUNG_LC-0739,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,73.0,71.0,35.00694444444444,2,0,1,1,3,1.0,0
+SEER_BRCA_00288,reihanenamdari/breast-cancer,Breast Cancer,68.0,16.0,1.7777777777777777,2,28,0,1,2,92.0,1
+SEER_BRCA_03277,reihanenamdari/breast-cancer,Breast Cancer,64.0,50.0,17.361111111111114,1,5,0,1,2,99.0,1
+SEER_BRCA_03668,reihanenamdari/breast-cancer,Breast Cancer,46.0,33.0,7.562500000000001,3,4,0,1,2,82.0,0
+SEER_BRCA_01039,reihanenamdari/breast-cancer,Breast Cancer,66.0,22.0,3.3611111111111107,2,22,1,1,2,72.0,0
+SEER_BRCA_00836,reihanenamdari/breast-cancer,Breast Cancer,57.0,15.0,1.5625,2,2,0,1,1,69.0,1
+SEER_BRCA_03689,reihanenamdari/breast-cancer,Breast Cancer,37.0,36.0,9.0,2,3,0,1,1,48.0,1
+SEER_BRCA_02020,reihanenamdari/breast-cancer,Breast Cancer,41.0,8.0,0.5,2,1,0,1,1,58.0,1
+SEER_BRCA_01896,reihanenamdari/breast-cancer,Breast Cancer,37.0,52.0,18.77777777777778,2,3,0,1,2,80.0,1
+SEER_BRCA_03800,reihanenamdari/breast-cancer,Breast Cancer,49.0,15.0,1.5625,2,1,0,1,1,80.0,1
+SEER_BRCA_02627,reihanenamdari/breast-cancer,Breast Cancer,48.0,27.0,5.0625,3,1,0,1,1,92.0,1
+SEER_BRCA_03580,reihanenamdari/breast-cancer,Breast Cancer,45.0,54.0,20.25,2,3,0,1,2,48.0,1
+ZKS_LUNG_LC-0421,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,64.0,28.444444444444443,2,0,0,1,2,22.0,0
+METABRIC_BRCA_04578,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,72.74,45.0,14.0625,2,1,0,1,1,197.33333330000002,0
+SEER_BRCA_03073,reihanenamdari/breast-cancer,Breast Cancer,69.0,42.0,12.249999999999998,2,2,0,1,1,48.0,1
+ZKS_LUNG_LC-0283,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,67.0,31.17361111111111,2,0,1,0,3,16.0,0
+SEER_BRCA_02499,reihanenamdari/breast-cancer,Breast Cancer,62.0,40.0,11.11111111111111,3,7,0,1,2,46.0,0
+SEER_BRCA_02975,reihanenamdari/breast-cancer,Breast Cancer,56.0,46.0,14.694444444444446,3,2,0,1,1,102.0,1
+METABRIC_BRCA_03033,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.07,19.0,2.506944444444444,2,0,0,1,0,70.4,0
+METABRIC_BRCA_00401,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,48.58,20.0,2.7777777777777777,3,0,0,1,0,26.26666667,0
+SEER_BRCA_00174,reihanenamdari/breast-cancer,Breast Cancer,60.0,10.0,0.6944444444444444,2,2,0,1,1,96.0,1
+METABRIC_BRCA_05152,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.19,17.0,2.006944444444444,2,1,0,1,1,115.93333329999999,0
+ZKS_LUNG_LC-1723,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,13.0,1.1736111111111112,2,0,0,1,0,27.0,1
+SEER_BRCA_00524,reihanenamdari/breast-cancer,Breast Cancer,67.0,100.0,65.0,2,17,0,1,2,39.0,0
+ZKS_LUNG_LC-0253,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,63.0,27.5625,2,0,0,1,1,40.0,1
+SEER_BRCA_02162,reihanenamdari/breast-cancer,Breast Cancer,44.0,23.0,3.6736111111111116,2,5,0,1,2,12.0,1
+SEER_BRCA_00789,reihanenamdari/breast-cancer,Breast Cancer,60.0,32.0,7.111111111111111,2,9,0,1,2,71.0,1
+SEER_BRCA_01178,reihanenamdari/breast-cancer,Breast Cancer,64.0,38.0,10.027777777777777,3,12,0,1,2,102.0,1
+ZKS_LUNG_LC-1286,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,98.0,65.0,2,0,1,1,3,16.0,0
+ZKS_LUNG_LC-0703,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,44.0,14.0,1.3611111111111112,2,0,0,1,0,86.0,1
+ZKS_LUNG_LC-1705,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,23.0,3.6736111111111116,2,0,0,1,0,83.0,0
+SEER_BRCA_02253,reihanenamdari/breast-cancer,Breast Cancer,63.0,26.0,4.694444444444445,2,2,0,1,1,94.0,1
+SEER_BRCA_02408,reihanenamdari/breast-cancer,Breast Cancer,59.0,25.0,4.340277777777779,2,5,0,1,2,56.0,1
+METABRIC_BRCA_04276,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,55.07,35.0,8.506944444444446,2,1,0,1,1,132.2,0
+METABRIC_BRCA_04996,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.65,18.0,2.25,1,1,0,1,1,99.76666667,0
+SEER_BRCA_01317,reihanenamdari/breast-cancer,Breast Cancer,34.0,25.0,4.340277777777779,2,1,0,1,1,62.0,1
+METABRIC_BRCA_04300,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.58,30.0,6.25,3,1,0,1,1,189.0333333,1
+ZKS_LUNG_LC-1726,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,36.0,60.0,25.0,2,0,0,1,1,7.0,0
+SEER_BRCA_00878,reihanenamdari/breast-cancer,Breast Cancer,40.0,20.0,2.7777777777777777,2,1,0,1,1,85.0,1
+METABRIC_BRCA_03417,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.16,20.0,2.7777777777777777,2,0,0,1,0,103.4666667,1
+SEER_BRCA_01984,reihanenamdari/breast-cancer,Breast Cancer,69.0,20.0,2.7777777777777777,3,3,0,1,1,70.0,1
+SEER_BRCA_00556,reihanenamdari/breast-cancer,Breast Cancer,61.0,36.0,9.0,2,7,0,1,2,60.0,1
+ZKS_LUNG_LC-0089,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,76.0,40.11111111111111,2,0,1,1,3,11.0,0
+ZKS_LUNG_LC-1098,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,14.0,1.3611111111111112,2,0,0,1,0,34.0,1
+SEER_BRCA_02089,reihanenamdari/breast-cancer,Breast Cancer,40.0,34.0,8.027777777777777,1,2,0,1,1,51.0,1
+ZKS_LUNG_LC-1059,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,54.0,20.25,2,0,1,1,3,10.0,0
+SEER_BRCA_01583,reihanenamdari/breast-cancer,Breast Cancer,47.0,24.0,4.000000000000001,3,1,0,1,1,81.0,1
+METABRIC_BRCA_05441,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,90.08,35.0,8.506944444444446,3,0,0,1,2,9.7,0
+SEER_BRCA_03213,reihanenamdari/breast-cancer,Breast Cancer,68.0,21.0,3.0624999999999996,2,1,0,1,1,78.0,1
+SEER_BRCA_03725,reihanenamdari/breast-cancer,Breast Cancer,46.0,65.0,29.340277777777775,2,10,0,1,2,30.0,0
+METABRIC_BRCA_03275,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,45.0,28.0,5.444444444444445,3,0,0,1,0,41.53333333,0
+METABRIC_BRCA_05633,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,62.7,30.0,6.25,3,7,0,1,2,35.03333333,0
+METABRIC_BRCA_05656,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,74.76,16.0,1.7777777777777777,2,0,0,1,0,126.4,0
+ZKS_LUNG_LC-1728,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,32.0,7.111111111111111,2,0,0,1,0,95.0,1
+ZKS_LUNG_LC-0587,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,46.0,14.694444444444446,2,0,1,1,3,8.0,0
+SEER_BRCA_03286,reihanenamdari/breast-cancer,Breast Cancer,53.0,94.0,61.361111111111114,3,5,1,1,2,71.0,1
+SEER_BRCA_00368,reihanenamdari/breast-cancer,Breast Cancer,63.0,41.0,11.67361111111111,3,4,0,1,1,107.0,1
+ZKS_LUNG_LC-0892,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,79.0,20.0,2.7777777777777777,2,0,0,1,1,10.0,1
+SEER_BRCA_01907,reihanenamdari/breast-cancer,Breast Cancer,59.0,55.0,21.006944444444443,2,11,0,1,2,75.0,1
+SEER_BRCA_01645,reihanenamdari/breast-cancer,Breast Cancer,56.0,49.0,16.67361111111111,2,4,0,1,1,74.0,1
+SEER_BRCA_03783,reihanenamdari/breast-cancer,Breast Cancer,54.0,45.0,14.0625,2,1,0,1,2,59.0,1
+SEER_BRCA_02040,reihanenamdari/breast-cancer,Breast Cancer,52.0,18.0,2.25,1,2,0,1,1,66.0,1
+SEER_BRCA_01266,reihanenamdari/breast-cancer,Breast Cancer,57.0,40.0,11.11111111111111,3,35,0,1,2,48.0,0
+SEER_BRCA_00449,reihanenamdari/breast-cancer,Breast Cancer,39.0,25.0,4.340277777777779,1,2,0,1,1,55.0,1
+SEER_BRCA_02037,reihanenamdari/breast-cancer,Breast Cancer,61.0,80.0,44.44444444444444,3,12,0,1,2,99.0,1
+SEER_BRCA_03319,reihanenamdari/breast-cancer,Breast Cancer,53.0,28.0,5.444444444444445,3,4,0,1,2,50.0,1
+ZKS_LUNG_LC-0972,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,28.0,5.444444444444445,2,0,0,1,0,72.0,1
+METABRIC_BRCA_05525,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.2,28.0,5.444444444444445,3,0,0,1,1,2.0,1
+METABRIC_BRCA_02952,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,52.67,12.0,1.0000000000000002,1,0,0,1,0,189.1,0
+METABRIC_BRCA_05300,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,55.53,15.0,1.5625,1,0,0,1,0,190.16666669999998,1
+SEER_BRCA_00604,reihanenamdari/breast-cancer,Breast Cancer,68.0,21.0,3.0624999999999996,1,3,0,1,1,62.0,1
+SEER_BRCA_02498,reihanenamdari/breast-cancer,Breast Cancer,56.0,40.0,11.11111111111111,2,1,0,1,1,92.0,1
+SEER_BRCA_02956,reihanenamdari/breast-cancer,Breast Cancer,65.0,20.0,2.7777777777777777,2,10,0,1,2,97.0,1
+SEER_BRCA_03149,reihanenamdari/breast-cancer,Breast Cancer,48.0,25.0,4.340277777777779,2,1,0,1,1,88.0,1
+SEER_BRCA_01412,reihanenamdari/breast-cancer,Breast Cancer,51.0,20.0,2.7777777777777777,2,1,0,1,1,66.0,1
+ZKS_LUNG_LC-0282,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,60.0,25.0,2,0,0,1,1,6.0,0
+SEER_BRCA_01529,reihanenamdari/breast-cancer,Breast Cancer,56.0,16.0,1.7777777777777777,1,1,0,1,1,77.0,1
+SEER_BRCA_00152,reihanenamdari/breast-cancer,Breast Cancer,60.0,20.0,2.7777777777777777,2,1,0,1,1,55.0,0
+SEER_BRCA_01806,reihanenamdari/breast-cancer,Breast Cancer,54.0,21.0,3.0624999999999996,3,12,0,1,2,67.0,1
+ZKS_LUNG_LC-1536,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,74.0,27.0,5.0625,2,0,0,1,1,39.0,0
+SEER_BRCA_02292,reihanenamdari/breast-cancer,Breast Cancer,53.0,40.0,11.11111111111111,3,28,0,1,2,55.0,1
+SEER_BRCA_03231,reihanenamdari/breast-cancer,Breast Cancer,58.0,30.0,6.25,2,4,0,1,2,49.0,1
+ZKS_LUNG_LC-0602,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,11.0,0.8402777777777777,2,0,0,1,0,58.0,1
+SEER_BRCA_00959,reihanenamdari/breast-cancer,Breast Cancer,66.0,16.0,1.7777777777777777,2,1,0,1,1,30.0,0
+ZKS_LUNG_LC-0393,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,76.0,40.11111111111111,2,0,1,1,3,13.0,0
+ZKS_LUNG_LC-0347,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,49.0,26.0,4.694444444444445,2,0,0,1,1,44.0,1
+SEER_BRCA_00857,reihanenamdari/breast-cancer,Breast Cancer,57.0,21.0,3.0624999999999996,1,3,0,1,1,107.0,1
+SEER_BRCA_02537,reihanenamdari/breast-cancer,Breast Cancer,47.0,37.0,9.506944444444446,2,2,0,1,1,67.0,1
+SEER_BRCA_03287,reihanenamdari/breast-cancer,Breast Cancer,63.0,29.0,5.840277777777778,3,1,0,1,1,58.0,1
+ZKS_LUNG_LC-0689,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,45.0,57.0,22.5625,2,0,0,1,1,31.0,1
+SEER_BRCA_03552,reihanenamdari/breast-cancer,Breast Cancer,63.0,15.0,1.5625,2,1,0,1,1,98.0,1
+SEER_BRCA_00277,reihanenamdari/breast-cancer,Breast Cancer,52.0,100.0,65.0,4,17,0,1,2,16.0,0
+SEER_BRCA_02758,reihanenamdari/breast-cancer,Breast Cancer,63.0,104.0,65.0,2,1,0,1,2,85.0,1
+SEER_BRCA_01855,reihanenamdari/breast-cancer,Breast Cancer,60.0,22.0,3.3611111111111107,2,1,0,1,1,58.0,1
+METABRIC_BRCA_00280,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,47.64,21.0,3.0624999999999996,2,0,0,1,1,172.9,0
+ZKS_LUNG_LC-0346,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,67.0,31.17361111111111,2,0,1,1,3,17.0,0
+SEER_BRCA_03185,reihanenamdari/breast-cancer,Breast Cancer,62.0,30.0,6.25,2,3,0,1,1,95.0,1
+ZKS_LUNG_LC-1886,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,23.0,3.6736111111111116,2,0,0,1,1,34.0,0
+METABRIC_BRCA_05305,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.88,30.0,6.25,2,1,0,1,1,149.43333330000002,0
+ZKS_LUNG_LC-0715,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,28.0,5.444444444444445,2,0,0,1,1,32.0,1
+SEER_BRCA_02484,reihanenamdari/breast-cancer,Breast Cancer,60.0,11.0,0.8402777777777777,3,5,0,1,2,78.0,1
+SEER_BRCA_00710,reihanenamdari/breast-cancer,Breast Cancer,45.0,12.0,1.0000000000000002,2,3,0,1,1,93.0,1
+ZKS_LUNG_LC-1498,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,55.0,21.006944444444443,2,0,0,1,2,11.0,0
+ZKS_LUNG_LC-1485,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,43.0,39.0,10.562500000000002,2,0,0,1,1,14.0,1
+SEER_BRCA_02900,reihanenamdari/breast-cancer,Breast Cancer,65.0,37.0,9.506944444444446,3,1,0,1,1,96.0,1
+SEER_BRCA_03412,reihanenamdari/breast-cancer,Breast Cancer,49.0,28.0,5.444444444444445,2,1,0,1,1,52.0,1
+ZKS_LUNG_LC-1599,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,10.0,0.6944444444444444,2,0,0,1,0,12.0,1
+METABRIC_BRCA_00586,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,77.99,65.0,29.340277777777775,2,1,0,1,2,77.23333333,0
+ZKS_LUNG_LC-1946,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,73.0,94.0,61.361111111111114,2,0,1,1,3,4.0,0
+METABRIC_BRCA_04818,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.74,57.0,22.5625,2,1,0,1,2,76.23333333,0
+METABRIC_BRCA_04661,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,81.11,25.0,4.340277777777779,2,0,0,1,1,234.2333333,1
+ZKS_LUNG_LC-1703,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,68.0,51.0,18.062499999999996,2,0,0,1,2,14.0,0
+METABRIC_BRCA_04695,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.12,50.0,17.361111111111114,2,2,0,1,1,21.3,0
+SEER_BRCA_01371,reihanenamdari/breast-cancer,Breast Cancer,50.0,36.0,9.0,2,4,0,1,2,74.0,1
+ZKS_LUNG_LC-0923,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,84.0,49.0,16.67361111111111,2,0,0,1,1,32.0,1
+SEER_BRCA_00656,reihanenamdari/breast-cancer,Breast Cancer,44.0,9.0,0.5625,2,2,0,1,1,102.0,1
+ZKS_LUNG_LC-1103,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,47.0,15.340277777777779,2,0,1,1,3,7.0,0
+ZKS_LUNG_LC-0875,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,57.0,22.5625,2,0,0,1,2,23.0,0
+SEER_BRCA_03105,reihanenamdari/breast-cancer,Breast Cancer,69.0,40.0,11.11111111111111,2,3,0,1,1,29.0,0
+SEER_BRCA_01351,reihanenamdari/breast-cancer,Breast Cancer,48.0,22.0,3.3611111111111107,2,3,0,1,1,65.0,1
+SEER_BRCA_01766,reihanenamdari/breast-cancer,Breast Cancer,68.0,45.0,14.0625,3,1,0,1,1,102.0,1
+SEER_BRCA_00395,reihanenamdari/breast-cancer,Breast Cancer,53.0,20.0,2.7777777777777777,2,1,0,1,1,93.0,1
+SEER_BRCA_01352,reihanenamdari/breast-cancer,Breast Cancer,59.0,16.0,1.7777777777777777,2,7,0,1,2,64.0,1
+SEER_BRCA_03096,reihanenamdari/breast-cancer,Breast Cancer,60.0,19.0,2.506944444444444,3,5,0,1,2,63.0,1
+SEER_BRCA_03421,reihanenamdari/breast-cancer,Breast Cancer,53.0,15.0,1.5625,1,1,0,1,1,69.0,1
+SEER_BRCA_01342,reihanenamdari/breast-cancer,Breast Cancer,46.0,20.0,2.7777777777777777,2,3,0,1,1,104.0,1
+SEER_BRCA_03301,reihanenamdari/breast-cancer,Breast Cancer,56.0,35.0,8.506944444444446,2,2,0,1,1,56.0,1
+ZKS_LUNG_LC-1363,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,56.0,21.77777777777778,2,0,0,1,2,20.0,0
+ZKS_LUNG_LC-0235,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,50.0,16.0,1.7777777777777777,2,0,0,1,0,37.0,1
+SEER_BRCA_02892,reihanenamdari/breast-cancer,Breast Cancer,68.0,50.0,17.361111111111114,2,6,0,1,2,67.0,1
+METABRIC_BRCA_06113,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,39.41,20.0,2.7777777777777777,2,2,0,1,1,124.56666670000001,0
+SEER_BRCA_00061,reihanenamdari/breast-cancer,Breast Cancer,51.0,17.0,2.006944444444444,2,1,0,1,1,49.0,1
+METABRIC_BRCA_05520,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,38.49,25.0,4.340277777777779,3,4,0,1,1,16.3,0
+ZKS_LUNG_LC-1189,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,77.0,64.0,28.444444444444443,2,0,0,1,1,58.0,1
+ZKS_LUNG_LC-0294,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,47.0,15.340277777777779,2,0,0,1,1,19.0,1
+ZKS_LUNG_LC-0444,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,24.0,4.000000000000001,2,0,0,1,0,75.0,0
+ZKS_LUNG_LC-1195,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,50.0,17.361111111111114,2,0,1,0,3,5.0,0
+METABRIC_BRCA_00426,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,50.48,42.0,12.249999999999998,2,2,0,1,1,131.1,1
+ZKS_LUNG_LC-0939,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,19.0,2.506944444444444,2,0,0,1,0,74.0,1
+ZKS_LUNG_LC-0584,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,79.0,55.0,21.006944444444443,2,0,1,1,3,1.0,0
+SEER_BRCA_02985,reihanenamdari/breast-cancer,Breast Cancer,59.0,18.0,2.25,2,1,0,1,1,40.0,0
+SEER_BRCA_01625,reihanenamdari/breast-cancer,Breast Cancer,49.0,14.0,1.3611111111111112,1,1,0,1,1,101.0,1
+SEER_BRCA_01515,reihanenamdari/breast-cancer,Breast Cancer,59.0,7.0,0.5,1,22,0,1,2,68.0,1
+ZKS_LUNG_LC-1950,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,13.0,1.1736111111111112,2,0,0,1,0,35.0,1
+ZKS_LUNG_LC-1309,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,44.0,20.0,2.7777777777777777,2,0,0,1,0,46.0,0
+SEER_BRCA_03709,reihanenamdari/breast-cancer,Breast Cancer,43.0,13.0,1.1736111111111112,2,2,0,1,1,80.0,1
+SEER_BRCA_03320,reihanenamdari/breast-cancer,Breast Cancer,49.0,17.0,2.006944444444444,3,3,0,1,1,89.0,1
+SEER_BRCA_01484,reihanenamdari/breast-cancer,Breast Cancer,64.0,28.0,5.444444444444445,1,1,0,1,1,50.0,1
+SEER_BRCA_02258,reihanenamdari/breast-cancer,Breast Cancer,47.0,12.0,1.0000000000000002,1,1,0,1,1,88.0,1
+ZKS_LUNG_LC-1493,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,28.0,5.444444444444445,2,0,0,1,1,47.0,1
+SEER_BRCA_02309,reihanenamdari/breast-cancer,Breast Cancer,62.0,25.0,4.340277777777779,2,6,0,1,2,70.0,1
+ZKS_LUNG_LC-0608,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,67.0,31.17361111111111,2,0,1,1,3,1.0,0
+ZKS_LUNG_LC-0233,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,57.0,68.0,32.11111111111111,2,0,0,1,2,11.0,0
+SEER_BRCA_01119,reihanenamdari/breast-cancer,Breast Cancer,52.0,15.0,1.5625,1,30,0,1,2,80.0,0
+METABRIC_BRCA_03548,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,66.85,20.0,2.7777777777777777,2,1,0,1,1,234.5333333,0
+METABRIC_BRCA_04004,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.16,15.0,1.5625,3,0,0,1,0,256.8666667,0
+SEER_BRCA_03427,reihanenamdari/breast-cancer,Breast Cancer,55.0,14.0,1.3611111111111112,3,1,0,1,1,88.0,1
+SEER_BRCA_03666,reihanenamdari/breast-cancer,Breast Cancer,39.0,20.0,2.7777777777777777,2,2,0,1,1,66.0,1
+ZKS_LUNG_LC-0955,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,47.0,65.0,29.340277777777775,2,0,1,1,2,3.0,0
+SEER_BRCA_03624,reihanenamdari/breast-cancer,Breast Cancer,46.0,16.0,1.7777777777777777,1,3,0,1,1,78.0,1
+SEER_BRCA_00482,reihanenamdari/breast-cancer,Breast Cancer,57.0,80.0,44.44444444444444,2,5,0,1,2,73.0,1
+SEER_BRCA_03500,reihanenamdari/breast-cancer,Breast Cancer,63.0,45.0,14.0625,2,7,0,1,2,51.0,1
+METABRIC_BRCA_05287,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.46,20.0,2.7777777777777777,2,0,0,1,0,124.0,0
+SEER_BRCA_01113,reihanenamdari/breast-cancer,Breast Cancer,66.0,50.0,17.361111111111114,2,6,0,1,2,97.0,1
+SEER_BRCA_02679,reihanenamdari/breast-cancer,Breast Cancer,52.0,30.0,6.25,2,2,0,1,1,38.0,1
+SEER_BRCA_02788,reihanenamdari/breast-cancer,Breast Cancer,69.0,30.0,6.25,3,16,0,1,2,42.0,0
+ZKS_LUNG_LC-0578,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,35.0,8.506944444444446,2,0,1,1,3,6.0,0
+SEER_BRCA_02121,reihanenamdari/breast-cancer,Breast Cancer,44.0,13.0,1.1736111111111112,3,1,0,1,1,97.0,1
+METABRIC_BRCA_03300,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,64.99,19.0,2.506944444444444,2,0,0,1,0,247.0,1
+METABRIC_BRCA_00126,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.95,35.0,8.506944444444446,2,0,0,1,1,127.63333329999999,1
+ZKS_LUNG_LC-0494,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,40.0,11.11111111111111,2,0,0,1,1,43.0,0
+SEER_BRCA_00136,reihanenamdari/breast-cancer,Breast Cancer,46.0,25.0,4.340277777777779,1,1,0,1,1,84.0,1
+SEER_BRCA_03455,reihanenamdari/breast-cancer,Breast Cancer,57.0,26.0,4.694444444444445,3,5,0,1,2,90.0,1
+SEER_BRCA_02432,reihanenamdari/breast-cancer,Breast Cancer,48.0,17.0,2.006944444444444,2,1,0,1,1,57.0,1
+METABRIC_BRCA_05045,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.11,25.0,4.340277777777779,3,0,0,1,1,168.3,0
+METABRIC_BRCA_05171,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,46.79,11.0,0.8402777777777777,2,0,0,1,0,185.0,0
+ZKS_LUNG_LC-0319,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,23.0,3.6736111111111116,2,0,0,1,0,52.0,1
+METABRIC_BRCA_04306,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.19,21.0,3.0624999999999996,1,0,0,1,1,234.7,0
+SEER_BRCA_01130,reihanenamdari/breast-cancer,Breast Cancer,49.0,16.0,1.7777777777777777,2,2,0,1,1,62.0,1
+ZKS_LUNG_LC-0734,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,51.0,18.062499999999996,2,0,1,1,3,13.0,0
+SEER_BRCA_01164,reihanenamdari/breast-cancer,Breast Cancer,59.0,23.0,3.6736111111111116,2,1,0,1,1,88.0,1
+SEER_BRCA_02695,reihanenamdari/breast-cancer,Breast Cancer,50.0,57.0,22.5625,2,4,0,1,2,69.0,1
+METABRIC_BRCA_00618,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.86,17.0,2.006944444444444,2,0,0,1,0,101.9,1
+SEER_BRCA_02516,reihanenamdari/breast-cancer,Breast Cancer,55.0,25.0,4.340277777777779,2,1,0,1,2,77.0,0
+SEER_BRCA_02904,reihanenamdari/breast-cancer,Breast Cancer,68.0,11.0,0.8402777777777777,2,1,0,1,1,88.0,1
+SEER_BRCA_00263,reihanenamdari/breast-cancer,Breast Cancer,67.0,12.0,1.0000000000000002,2,3,0,1,1,67.0,0
+METABRIC_BRCA_05623,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,44.99,20.0,2.7777777777777777,2,0,0,1,0,137.8,0
+SEER_BRCA_01488,reihanenamdari/breast-cancer,Breast Cancer,54.0,15.0,1.5625,2,1,0,1,1,102.0,1
+ZKS_LUNG_LC-1021,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,75.0,39.0625,2,0,0,1,2,25.0,0
+SEER_BRCA_02944,reihanenamdari/breast-cancer,Breast Cancer,69.0,25.0,4.340277777777779,1,2,0,1,1,63.0,1
+ZKS_LUNG_LC-1628,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,47.0,44.0,13.444444444444443,2,0,0,1,1,43.0,1
+SEER_BRCA_00265,reihanenamdari/breast-cancer,Breast Cancer,65.0,25.0,4.340277777777779,1,1,0,1,1,100.0,1
+SEER_BRCA_03001,reihanenamdari/breast-cancer,Breast Cancer,56.0,36.0,9.0,2,1,0,1,1,78.0,1
+SEER_BRCA_02468,reihanenamdari/breast-cancer,Breast Cancer,51.0,21.0,3.0624999999999996,3,1,0,1,1,98.0,1
+SEER_BRCA_01661,reihanenamdari/breast-cancer,Breast Cancer,48.0,24.0,4.000000000000001,3,2,0,1,1,106.0,1
+METABRIC_BRCA_00386,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,66.83,15.0,1.5625,3,8,0,1,2,138.1333333,1
+SEER_BRCA_02641,reihanenamdari/breast-cancer,Breast Cancer,46.0,14.0,1.3611111111111112,2,2,0,1,1,104.0,1
+METABRIC_BRCA_00318,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,58.01,18.0,2.25,2,0,0,1,0,168.7,1
+SEER_BRCA_03316,reihanenamdari/breast-cancer,Breast Cancer,42.0,15.0,1.5625,3,3,0,1,1,86.0,1
+SEER_BRCA_01680,reihanenamdari/breast-cancer,Breast Cancer,39.0,8.0,0.5,2,2,0,1,1,81.0,1
+METABRIC_BRCA_00512,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.74,24.0,4.000000000000001,1,0,0,1,1,121.53333329999998,1
+SEER_BRCA_02453,reihanenamdari/breast-cancer,Breast Cancer,56.0,24.0,4.000000000000001,2,1,0,1,1,35.0,0
+SEER_BRCA_03873,reihanenamdari/breast-cancer,Breast Cancer,45.0,21.0,3.0624999999999996,3,1,0,1,1,86.0,1
+SEER_BRCA_01243,reihanenamdari/breast-cancer,Breast Cancer,51.0,17.0,2.006944444444444,3,6,0,1,2,106.0,1
+SEER_BRCA_03608,reihanenamdari/breast-cancer,Breast Cancer,59.0,40.0,11.11111111111111,2,1,0,1,1,45.0,1
+ZKS_LUNG_LC-1622,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,30.0,34.0,8.027777777777777,2,0,0,1,2,9.0,0
+SEER_BRCA_00236,reihanenamdari/breast-cancer,Breast Cancer,48.0,60.0,25.0,2,21,1,1,2,53.0,1
+ZKS_LUNG_LC-1236,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,93.0,60.06250000000001,2,0,1,1,3,8.0,0
+SEER_BRCA_03083,reihanenamdari/breast-cancer,Breast Cancer,58.0,35.0,8.506944444444446,1,3,0,1,1,49.0,1
+ZKS_LUNG_LC-1734,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,56.0,21.77777777777778,2,0,1,0,3,2.0,0
+SEER_BRCA_02511,reihanenamdari/breast-cancer,Breast Cancer,48.0,15.0,1.5625,2,3,0,1,1,99.0,1
+SEER_BRCA_00186,reihanenamdari/breast-cancer,Breast Cancer,68.0,68.0,32.11111111111111,2,3,0,1,2,81.0,1
+SEER_BRCA_03082,reihanenamdari/breast-cancer,Breast Cancer,41.0,35.0,8.506944444444446,3,12,0,1,2,71.0,1
+ZKS_LUNG_LC-1004,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,28.0,5.444444444444445,2,0,0,1,1,33.0,1
+SEER_BRCA_02076,reihanenamdari/breast-cancer,Breast Cancer,47.0,24.0,4.000000000000001,2,1,0,1,1,92.0,1
+SEER_BRCA_00122,reihanenamdari/breast-cancer,Breast Cancer,50.0,50.0,17.361111111111114,2,16,0,1,2,62.0,1
+SEER_BRCA_03606,reihanenamdari/breast-cancer,Breast Cancer,58.0,17.0,2.006944444444444,2,2,0,1,1,72.0,1
+ZKS_LUNG_LC-1520,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,77.0,41.17361111111112,2,0,1,1,3,8.0,0
+METABRIC_BRCA_02850,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,31.48,31.0,6.6736111111111125,3,11,0,1,2,9.433333333,0
+METABRIC_BRCA_05396,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.84,14.0,1.3611111111111112,3,0,0,1,0,165.66666669999998,1
+SEER_BRCA_02066,reihanenamdari/breast-cancer,Breast Cancer,44.0,17.0,2.006944444444444,1,15,0,1,1,94.0,1
+METABRIC_BRCA_00116,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,42.55,60.0,25.0,2,1,0,1,2,122.26666670000002,1
+ZKS_LUNG_LC-1680,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,28.0,5.444444444444445,2,0,0,1,0,72.0,0
+ZKS_LUNG_LC-1712,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,50.0,8.0,0.5,2,0,0,1,0,87.0,1
+SEER_BRCA_02104,reihanenamdari/breast-cancer,Breast Cancer,57.0,25.0,4.340277777777779,3,3,0,1,1,70.0,1
+METABRIC_BRCA_03850,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,65.89,20.0,2.7777777777777777,2,0,0,1,0,72.3,1
+METABRIC_BRCA_00000,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.65,22.0,3.3611111111111107,3,10,0,1,1,140.5,1
+SEER_BRCA_00873,reihanenamdari/breast-cancer,Breast Cancer,52.0,123.0,65.0,3,7,0,1,2,74.0,1
+ZKS_LUNG_LC-1545,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,43.0,12.840277777777779,2,0,1,1,3,13.0,0
+ZKS_LUNG_LC-0768,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,61.0,25.840277777777775,2,0,1,1,3,9.0,0
+SEER_BRCA_00685,reihanenamdari/breast-cancer,Breast Cancer,43.0,34.0,8.027777777777777,3,2,0,1,1,72.0,1
+METABRIC_BRCA_00637,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.71,31.0,6.6736111111111125,3,0,0,1,1,80.66666667,1
+ZKS_LUNG_LC-1783,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,46.0,14.694444444444446,2,0,1,1,3,7.0,0
+SEER_BRCA_02235,reihanenamdari/breast-cancer,Breast Cancer,35.0,10.0,0.6944444444444444,3,1,0,1,1,83.0,1
+METABRIC_BRCA_04961,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.94,25.0,4.340277777777779,2,0,0,1,1,219.4666667,1
+SEER_BRCA_01173,reihanenamdari/breast-cancer,Breast Cancer,44.0,9.0,0.5625,1,1,0,1,1,86.0,1
+SEER_BRCA_01241,reihanenamdari/breast-cancer,Breast Cancer,46.0,30.0,6.25,2,2,0,1,1,85.0,1
+METABRIC_BRCA_00391,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,61.23,50.0,17.361111111111114,3,15,0,1,2,142.4666667,1
+SEER_BRCA_00858,reihanenamdari/breast-cancer,Breast Cancer,62.0,20.0,2.7777777777777777,3,3,0,1,1,58.0,1
+METABRIC_BRCA_00483,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,49.61,21.0,3.0624999999999996,3,2,0,1,1,74.46666667,0
+SEER_BRCA_02761,reihanenamdari/breast-cancer,Breast Cancer,56.0,35.0,8.506944444444446,2,5,0,1,2,66.0,1
+ZKS_LUNG_LC-0522,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,20.0,2.7777777777777777,2,0,0,1,1,18.0,1
+METABRIC_BRCA_04342,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,73.2,62.0,26.69444444444445,2,3,0,1,2,232.7666667,0
+SEER_BRCA_00051,reihanenamdari/breast-cancer,Breast Cancer,69.0,55.0,21.006944444444443,2,1,0,1,2,71.0,1
+ZKS_LUNG_LC-0358,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,44.0,13.444444444444443,2,0,0,1,1,32.0,0
+SEER_BRCA_03263,reihanenamdari/breast-cancer,Breast Cancer,53.0,40.0,11.11111111111111,1,2,0,1,1,65.0,1
+ZKS_LUNG_LC-1251,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,12.0,1.0000000000000002,2,0,0,1,0,74.0,1
+ZKS_LUNG_LC-0279,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,53.0,19.506944444444443,2,0,0,1,2,22.0,0
+ZKS_LUNG_LC-1442,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,13.0,1.1736111111111112,2,0,0,1,0,44.0,1
+SEER_BRCA_02083,reihanenamdari/breast-cancer,Breast Cancer,56.0,25.0,4.340277777777779,2,1,0,1,1,82.0,1
+ZKS_LUNG_LC-0983,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,45.0,14.0625,2,0,0,1,1,50.0,1
+SEER_BRCA_03094,reihanenamdari/breast-cancer,Breast Cancer,52.0,20.0,2.7777777777777777,3,8,0,1,2,10.0,0
+ZKS_LUNG_LC-0147,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,73.0,17.0,2.006944444444444,2,0,0,1,0,49.0,1
+SEER_BRCA_00312,reihanenamdari/breast-cancer,Breast Cancer,54.0,15.0,1.5625,1,6,0,1,2,68.0,1
+METABRIC_BRCA_00293,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,51.62,13.0,1.1736111111111112,1,0,0,1,0,64.36666667,1
+SEER_BRCA_01481,reihanenamdari/breast-cancer,Breast Cancer,66.0,15.0,1.5625,2,1,0,1,1,90.0,1
+METABRIC_BRCA_05563,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,76.3,15.0,1.5625,2,0,0,1,0,117.66666670000001,0
+SEER_BRCA_03046,reihanenamdari/breast-cancer,Breast Cancer,41.0,10.0,0.6944444444444444,2,1,0,1,1,50.0,1
+METABRIC_BRCA_03824,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,49.45,22.0,3.3611111111111107,3,0,0,1,0,126.46666670000002,0
+SEER_BRCA_02099,reihanenamdari/breast-cancer,Breast Cancer,68.0,15.0,1.5625,2,1,0,1,1,68.0,1
+ZKS_LUNG_LC-0895,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,38.0,46.0,14.694444444444446,2,0,0,1,1,58.0,1
+ZKS_LUNG_LC-0450,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,73.0,37.00694444444444,2,0,0,1,2,7.0,0
+SEER_BRCA_01449,reihanenamdari/breast-cancer,Breast Cancer,42.0,12.0,1.0000000000000002,3,2,0,1,1,102.0,1
+SEER_BRCA_03276,reihanenamdari/breast-cancer,Breast Cancer,47.0,20.0,2.7777777777777777,3,2,0,1,1,27.0,0
+ZKS_LUNG_LC-0575,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,5.0,0.5,2,0,0,1,0,62.0,1
+SEER_BRCA_03160,reihanenamdari/breast-cancer,Breast Cancer,63.0,27.0,5.0625,1,7,0,1,2,106.0,1
+METABRIC_BRCA_04350,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,35.64,15.0,1.5625,3,3,0,1,1,31.06666667,0
+METABRIC_BRCA_05061,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,71.05,25.0,4.340277777777779,2,2,0,1,1,39.43333333,1
+METABRIC_BRCA_03754,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,57.01,25.0,4.340277777777779,3,0,0,1,0,92.73333333,0
+METABRIC_BRCA_00594,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,77.96,45.0,14.0625,3,1,0,1,2,44.23333333,1
+SEER_BRCA_03474,reihanenamdari/breast-cancer,Breast Cancer,49.0,22.0,3.3611111111111107,3,2,0,1,1,50.0,1
+SEER_BRCA_00689,reihanenamdari/breast-cancer,Breast Cancer,53.0,45.0,14.0625,2,5,0,1,2,95.0,1
+METABRIC_BRCA_05499,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,65.5,20.0,2.7777777777777777,1,0,0,1,0,123.73333329999998,1
+SEER_BRCA_01765,reihanenamdari/breast-cancer,Breast Cancer,55.0,20.0,2.7777777777777777,2,2,0,1,1,91.0,1
+ZKS_LUNG_LC-1833,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,41.0,41.0,11.67361111111111,2,0,0,1,1,10.0,0
+METABRIC_BRCA_00558,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.88,28.0,5.444444444444445,3,0,0,1,1,97.83333333,0
+SEER_BRCA_02782,reihanenamdari/breast-cancer,Breast Cancer,60.0,45.0,14.0625,2,7,0,1,2,48.0,1
+ZKS_LUNG_LC-1546,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,51.0,18.062499999999996,2,0,0,1,1,63.0,1
+METABRIC_BRCA_00358,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,57.87,26.0,4.694444444444445,3,2,0,1,1,32.86666667,1
+METABRIC_BRCA_05259,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,41.28,35.0,8.506944444444446,3,1,0,1,1,46.16666667,0
+ZKS_LUNG_LC-0975,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,85.0,50.173611111111114,2,0,1,0,3,3.0,0
+ZKS_LUNG_LC-1885,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,60.0,25.0,2,0,1,1,3,10.0,0
+METABRIC_BRCA_00382,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.05,22.0,3.3611111111111107,2,2,0,1,1,136.4666667,1
+SEER_BRCA_02389,reihanenamdari/breast-cancer,Breast Cancer,42.0,25.0,4.340277777777779,2,6,0,1,2,70.0,1
+SEER_BRCA_03381,reihanenamdari/breast-cancer,Breast Cancer,57.0,30.0,6.25,2,1,0,1,1,93.0,1
+SEER_BRCA_00219,reihanenamdari/breast-cancer,Breast Cancer,50.0,75.0,39.0625,3,27,1,1,2,23.0,0
+ZKS_LUNG_LC-0714,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,77.0,40.0,11.11111111111111,2,0,0,1,1,20.0,1
+SEER_BRCA_03726,reihanenamdari/breast-cancer,Breast Cancer,57.0,55.0,21.006944444444443,3,4,0,1,2,102.0,1
+SEER_BRCA_03306,reihanenamdari/breast-cancer,Breast Cancer,66.0,23.0,3.6736111111111116,2,1,0,1,1,89.0,1
+METABRIC_BRCA_00463,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.48,21.0,3.0624999999999996,2,0,0,1,0,120.56666670000001,0
+SEER_BRCA_01332,reihanenamdari/breast-cancer,Breast Cancer,46.0,19.0,2.506944444444444,2,1,0,1,1,107.0,1
+ZKS_LUNG_LC-1150,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,72.0,20.0,2.7777777777777777,2,0,0,1,0,43.0,0
+SEER_BRCA_00229,reihanenamdari/breast-cancer,Breast Cancer,66.0,32.0,7.111111111111111,2,4,0,1,2,93.0,1
+METABRIC_BRCA_00542,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,39.3,23.0,3.6736111111111116,3,5,0,1,1,48.6,0
+ZKS_LUNG_LC-1240,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,31.0,6.6736111111111125,2,0,1,1,1,50.0,0
+METABRIC_BRCA_03002,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,62.32,30.0,6.25,2,1,0,1,1,140.56666669999998,0
+METABRIC_BRCA_05572,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,47.88,15.0,1.5625,3,0,0,1,0,178.6333333,1
+ZKS_LUNG_LC-0889,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,62.0,26.69444444444445,2,0,1,1,3,4.0,0
+ZKS_LUNG_LC-0978,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,72.0,57.0,22.5625,2,0,1,1,3,1.0,0
+SEER_BRCA_03151,reihanenamdari/breast-cancer,Breast Cancer,61.0,15.0,1.5625,2,1,0,1,1,98.0,1
+SEER_BRCA_02147,reihanenamdari/breast-cancer,Breast Cancer,31.0,55.0,21.006944444444443,2,14,0,1,2,88.0,1
+SEER_BRCA_02012,reihanenamdari/breast-cancer,Breast Cancer,55.0,22.0,3.3611111111111107,3,1,0,1,1,50.0,1
+SEER_BRCA_00350,reihanenamdari/breast-cancer,Breast Cancer,44.0,52.0,18.77777777777778,2,4,0,1,2,104.0,1
+SEER_BRCA_02192,reihanenamdari/breast-cancer,Breast Cancer,45.0,70.0,34.027777777777786,3,8,0,1,2,28.0,1
+ZKS_LUNG_LC-1064,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,64.0,69.0,33.06249999999999,2,0,1,1,3,10.0,0
+SEER_BRCA_03636,reihanenamdari/breast-cancer,Breast Cancer,41.0,42.0,12.249999999999998,3,13,0,1,2,81.0,1
+ZKS_LUNG_LC-1196,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,50.0,17.361111111111114,2,0,1,0,3,7.0,0
+SEER_BRCA_03379,reihanenamdari/breast-cancer,Breast Cancer,42.0,13.0,1.1736111111111112,1,1,0,1,1,67.0,1
+SEER_BRCA_01419,reihanenamdari/breast-cancer,Breast Cancer,55.0,14.0,1.3611111111111112,1,10,0,1,2,56.0,0
+ZKS_LUNG_LC-0713,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,52.0,26.0,4.694444444444445,2,0,0,1,0,38.0,1
+SEER_BRCA_02631,reihanenamdari/breast-cancer,Breast Cancer,35.0,28.0,5.444444444444445,3,4,0,1,2,79.0,1
+METABRIC_BRCA_05102,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.93,20.0,2.7777777777777777,3,20,0,1,1,30.36666667,0
+SEER_BRCA_02336,reihanenamdari/breast-cancer,Breast Cancer,37.0,50.0,17.361111111111114,2,2,0,1,1,49.0,1
+METABRIC_BRCA_03865,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,49.37,15.0,1.5625,1,0,0,1,0,199.9666667,1
+SEER_BRCA_01854,reihanenamdari/breast-cancer,Breast Cancer,54.0,27.0,5.0625,2,3,0,1,1,96.0,1
+ZKS_LUNG_LC-1733,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,30.0,6.25,2,0,0,1,2,8.0,1
+SEER_BRCA_01060,reihanenamdari/breast-cancer,Breast Cancer,67.0,21.0,3.0624999999999996,4,17,0,1,2,75.0,1
+SEER_BRCA_03766,reihanenamdari/breast-cancer,Breast Cancer,56.0,15.0,1.5625,2,6,0,1,2,69.0,1
+ZKS_LUNG_LC-0172,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,50.0,29.0,5.840277777777778,2,0,0,1,1,31.0,1
+ZKS_LUNG_LC-1348,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,34.0,8.027777777777777,2,0,0,1,2,8.0,0
+ZKS_LUNG_LC-1261,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,22.0,3.3611111111111107,2,0,0,1,0,49.0,1
+SEER_BRCA_03217,reihanenamdari/breast-cancer,Breast Cancer,48.0,48.0,16.000000000000004,2,6,0,1,2,94.0,1
+ZKS_LUNG_LC-0022,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,33.0,7.562500000000001,2,0,0,1,1,50.0,1
+SEER_BRCA_02817,reihanenamdari/breast-cancer,Breast Cancer,52.0,2.0,0.5,2,1,0,1,1,94.0,1
+SEER_BRCA_01166,reihanenamdari/breast-cancer,Breast Cancer,50.0,17.0,2.006944444444444,3,4,0,1,2,83.0,1
+ZKS_LUNG_LC-0781,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,57.0,32.0,7.111111111111111,2,0,0,1,2,10.0,0
+SEER_BRCA_02584,reihanenamdari/breast-cancer,Breast Cancer,58.0,60.0,25.0,2,5,0,1,2,92.0,1
+ZKS_LUNG_LC-0517,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,72.0,55.0,21.006944444444443,2,0,0,1,1,24.0,1
+ZKS_LUNG_LC-1410,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,37.0,9.506944444444446,2,0,0,1,1,28.0,1
+SEER_BRCA_04016,reihanenamdari/breast-cancer,Breast Cancer,46.0,28.0,5.444444444444445,2,1,0,1,1,19.0,0
+SEER_BRCA_03269,reihanenamdari/breast-cancer,Breast Cancer,37.0,18.0,2.25,2,1,0,1,1,72.0,1
+SEER_BRCA_03401,reihanenamdari/breast-cancer,Breast Cancer,69.0,15.0,1.5625,2,1,0,1,1,65.0,1
+SEER_BRCA_04001,reihanenamdari/breast-cancer,Breast Cancer,57.0,15.0,1.5625,1,1,0,1,1,61.0,1
+SEER_BRCA_02490,reihanenamdari/breast-cancer,Breast Cancer,36.0,15.0,1.5625,2,1,0,1,1,53.0,1
+ZKS_LUNG_LC-0828,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,55.0,20.0,2.7777777777777777,2,0,0,1,0,88.0,0
+SEER_BRCA_03968,reihanenamdari/breast-cancer,Breast Cancer,66.0,12.0,1.0000000000000002,2,1,0,1,1,21.0,0
+SEER_BRCA_02501,reihanenamdari/breast-cancer,Breast Cancer,65.0,85.0,50.173611111111114,2,1,1,1,2,20.0,0
+ZKS_LUNG_LC-1121,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,57.0,48.0,16.000000000000004,2,0,0,1,1,22.0,1
+SEER_BRCA_03521,reihanenamdari/breast-cancer,Breast Cancer,54.0,18.0,2.25,2,4,0,1,2,88.0,1
+SEER_BRCA_00250,reihanenamdari/breast-cancer,Breast Cancer,40.0,50.0,17.361111111111114,2,6,0,1,2,106.0,1
+SEER_BRCA_01429,reihanenamdari/breast-cancer,Breast Cancer,60.0,12.0,1.0000000000000002,2,20,0,1,2,55.0,1
+METABRIC_BRCA_02963,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,53.99,10.0,0.6944444444444444,2,4,0,1,2,227.83333330000002,0
+SEER_BRCA_03479,reihanenamdari/breast-cancer,Breast Cancer,52.0,8.0,0.5,1,1,0,1,1,72.0,1
+SEER_BRCA_01718,reihanenamdari/breast-cancer,Breast Cancer,46.0,15.0,1.5625,2,1,0,1,1,30.0,1
+ZKS_LUNG_LC-0356,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,38.0,10.027777777777777,2,0,0,1,1,19.0,0
+ZKS_LUNG_LC-0123,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,49.0,30.0,6.25,2,0,0,1,0,39.0,1
+SEER_BRCA_03916,reihanenamdari/breast-cancer,Breast Cancer,64.0,30.0,6.25,3,4,0,1,2,65.0,0
+SEER_BRCA_01388,reihanenamdari/breast-cancer,Breast Cancer,54.0,37.0,9.506944444444446,2,1,0,1,1,76.0,1
+SEER_BRCA_00041,reihanenamdari/breast-cancer,Breast Cancer,64.0,17.0,2.006944444444444,2,2,0,1,1,61.0,1
+SEER_BRCA_02151,reihanenamdari/breast-cancer,Breast Cancer,66.0,30.0,6.25,3,2,0,1,1,99.0,1
+METABRIC_BRCA_06138,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.85,37.0,9.506944444444446,3,4,0,1,1,25.63333333,0
+SEER_BRCA_02133,reihanenamdari/breast-cancer,Breast Cancer,49.0,28.0,5.444444444444445,3,6,0,1,2,105.0,1
+METABRIC_BRCA_00064,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,69.13,18.0,2.25,2,0,0,1,0,108.93333329999999,1
+SEER_BRCA_03342,reihanenamdari/breast-cancer,Breast Cancer,58.0,10.0,0.6944444444444444,2,1,0,1,1,62.0,1
+SEER_BRCA_03692,reihanenamdari/breast-cancer,Breast Cancer,42.0,40.0,11.11111111111111,2,4,0,1,2,107.0,1
+SEER_BRCA_03388,reihanenamdari/breast-cancer,Breast Cancer,47.0,21.0,3.0624999999999996,3,2,0,1,1,67.0,1
+METABRIC_BRCA_04705,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.58,27.0,5.0625,2,0,0,1,1,213.1,0
+ZKS_LUNG_LC-1678,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,78.0,46.0,14.694444444444446,2,0,1,1,3,16.0,0
+SEER_BRCA_01615,reihanenamdari/breast-cancer,Breast Cancer,65.0,24.0,4.000000000000001,2,5,0,1,2,80.0,1
+ZKS_LUNG_LC-0919,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,56.0,21.77777777777778,2,0,0,1,1,6.0,1
+METABRIC_BRCA_00418,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,58.72,31.0,6.6736111111111125,3,1,0,1,1,102.0666667,1
+ZKS_LUNG_LC-1216,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,32.0,7.111111111111111,2,0,0,1,0,87.0,1
+ZKS_LUNG_LC-1043,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,87.0,52.5625,2,0,1,1,3,1.0,0
+ZKS_LUNG_LC-0545,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,71.0,20.0,2.7777777777777777,2,0,0,1,1,36.0,0
+SEER_BRCA_01752,reihanenamdari/breast-cancer,Breast Cancer,56.0,28.0,5.444444444444445,2,8,0,1,2,70.0,1
+SEER_BRCA_00407,reihanenamdari/breast-cancer,Breast Cancer,42.0,25.0,4.340277777777779,3,2,0,1,1,104.0,1
+ZKS_LUNG_LC-0333,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,82.0,46.69444444444444,2,0,0,1,2,13.0,0
+ZKS_LUNG_LC-1910,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,14.0,1.3611111111111112,2,0,0,1,0,66.0,1
+ZKS_LUNG_LC-0023,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,45.0,11.0,0.8402777777777777,2,0,0,1,0,106.0,1
+METABRIC_BRCA_03222,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,63.03,17.0,2.006944444444444,1,0,0,1,0,23.93333333,0
+ZKS_LUNG_LC-0592,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,54.0,20.0,2.7777777777777777,2,0,0,1,1,48.0,0
+SEER_BRCA_02509,reihanenamdari/breast-cancer,Breast Cancer,48.0,30.0,6.25,3,5,0,1,2,16.0,0
+METABRIC_BRCA_00891,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,83.68,37.0,9.506944444444446,1,2,0,1,1,149.4,1
+METABRIC_BRCA_03462,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,40.92,16.0,1.7777777777777777,2,2,0,1,1,234.2333333,1
+ZKS_LUNG_LC-0998,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,43.0,12.840277777777779,2,0,0,1,1,27.0,0
+SEER_BRCA_02304,reihanenamdari/breast-cancer,Breast Cancer,52.0,12.0,1.0000000000000002,2,3,0,1,1,69.0,1
+SEER_BRCA_02824,reihanenamdari/breast-cancer,Breast Cancer,67.0,13.0,1.1736111111111112,2,2,0,1,1,93.0,1
+SEER_BRCA_02676,reihanenamdari/breast-cancer,Breast Cancer,49.0,40.0,11.11111111111111,3,2,0,1,1,105.0,1
+SEER_BRCA_02348,reihanenamdari/breast-cancer,Breast Cancer,51.0,24.0,4.000000000000001,2,4,0,1,2,94.0,1
+ZKS_LUNG_LC-1026,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,58.0,63.0,27.5625,2,0,0,1,2,14.0,0
+SEER_BRCA_00066,reihanenamdari/breast-cancer,Breast Cancer,31.0,70.0,34.027777777777786,3,23,0,1,2,44.0,0
+ZKS_LUNG_LC-1586,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,42.0,12.249999999999998,2,0,0,1,2,21.0,0
+ZKS_LUNG_LC-1353,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,63.0,46.0,14.694444444444446,2,0,0,1,1,34.0,1
+SEER_BRCA_02886,reihanenamdari/breast-cancer,Breast Cancer,64.0,62.0,26.69444444444445,2,4,0,1,2,50.0,1
+SEER_BRCA_02179,reihanenamdari/breast-cancer,Breast Cancer,67.0,25.0,4.340277777777779,2,1,0,1,1,92.0,1
+ZKS_LUNG_LC-1376,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,73.0,25.0,4.340277777777779,2,0,0,1,0,41.0,0
+ZKS_LUNG_LC-0887,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,42.0,57.0,22.5625,2,0,1,1,3,6.0,0
+SEER_BRCA_03007,reihanenamdari/breast-cancer,Breast Cancer,43.0,57.0,22.5625,2,4,0,1,2,95.0,1
+ZKS_LUNG_LC-0570,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,66.0,29.0,5.840277777777778,2,0,0,1,0,62.0,1
+SEER_BRCA_01612,reihanenamdari/breast-cancer,Breast Cancer,57.0,45.0,14.0625,3,3,0,1,1,67.0,1
+SEER_BRCA_00268,reihanenamdari/breast-cancer,Breast Cancer,64.0,22.0,3.3611111111111107,1,1,0,1,1,45.0,0
+SEER_BRCA_00202,reihanenamdari/breast-cancer,Breast Cancer,66.0,12.0,1.0000000000000002,2,1,0,1,1,45.0,0
+ZKS_LUNG_LC-0431,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,53.0,81.0,45.56250000000001,2,0,1,1,2,27.0,0
+SEER_BRCA_02093,reihanenamdari/breast-cancer,Breast Cancer,38.0,81.0,45.56250000000001,3,10,0,1,2,81.0,0
+ZKS_LUNG_LC-0458,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,23.0,3.6736111111111116,2,0,0,1,0,29.0,0
+ZKS_LUNG_LC-1895,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,48.0,16.000000000000004,2,0,1,1,2,20.0,0
+SEER_BRCA_03857,reihanenamdari/breast-cancer,Breast Cancer,42.0,21.0,3.0624999999999996,3,1,0,1,1,59.0,0
+SEER_BRCA_02407,reihanenamdari/breast-cancer,Breast Cancer,66.0,30.0,6.25,2,1,0,1,1,6.0,0
+SEER_BRCA_02821,reihanenamdari/breast-cancer,Breast Cancer,52.0,21.0,3.0624999999999996,2,3,0,1,1,105.0,1
+ZKS_LUNG_LC-0076,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,110.0,65.0,2,0,1,1,3,1.0,0
+SEER_BRCA_03075,reihanenamdari/breast-cancer,Breast Cancer,57.0,16.0,1.7777777777777777,2,1,0,1,1,55.0,1
+METABRIC_BRCA_04849,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,81.52,30.0,6.25,3,0,0,1,1,45.33333333,0
+SEER_BRCA_00235,reihanenamdari/breast-cancer,Breast Cancer,68.0,14.0,1.3611111111111112,2,1,0,1,1,72.0,1
+METABRIC_BRCA_02912,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.6,20.0,2.7777777777777777,3,5,0,1,2,267.4,1
+METABRIC_BRCA_02904,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,34.83,25.0,4.340277777777779,3,1,0,1,1,125.6,0
+ZKS_LUNG_LC-0502,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,47.0,13.0,1.1736111111111112,2,0,0,1,0,54.0,1
+SEER_BRCA_03466,reihanenamdari/breast-cancer,Breast Cancer,61.0,30.0,6.25,3,3,0,1,1,78.0,1
+METABRIC_BRCA_04698,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.18,20.0,2.7777777777777777,3,1,0,1,1,170.66666669999998,0
+METABRIC_BRCA_04416,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,44.89,25.0,4.340277777777779,3,3,0,1,1,241.6,0
+SEER_BRCA_00703,reihanenamdari/breast-cancer,Breast Cancer,59.0,35.0,8.506944444444446,2,10,0,1,2,82.0,1
+SEER_BRCA_00911,reihanenamdari/breast-cancer,Breast Cancer,45.0,30.0,6.25,2,1,0,1,1,87.0,1
+SEER_BRCA_00445,reihanenamdari/breast-cancer,Breast Cancer,42.0,20.0,2.7777777777777777,2,3,0,1,1,75.0,1
+SEER_BRCA_00090,reihanenamdari/breast-cancer,Breast Cancer,53.0,60.0,25.0,3,1,0,1,2,91.0,0
+ZKS_LUNG_LC-0634,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,49.0,59.0,24.17361111111111,2,0,1,1,3,4.0,0
+ZKS_LUNG_LC-1029,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,68.0,32.11111111111111,2,0,0,1,2,21.0,0
+METABRIC_BRCA_05453,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,36.99,30.0,6.25,3,3,0,1,1,57.3,0
+SEER_BRCA_02493,reihanenamdari/breast-cancer,Breast Cancer,62.0,25.0,4.340277777777779,2,2,0,1,1,46.0,0
+METABRIC_BRCA_05293,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.86,30.0,6.25,2,0,0,1,1,208.9666667,0
+SEER_BRCA_02884,reihanenamdari/breast-cancer,Breast Cancer,65.0,63.0,27.5625,1,6,0,1,2,95.0,1
+SEER_BRCA_01150,reihanenamdari/breast-cancer,Breast Cancer,46.0,65.0,29.340277777777775,2,10,0,1,2,98.0,1
+SEER_BRCA_03665,reihanenamdari/breast-cancer,Breast Cancer,46.0,8.0,0.5,2,1,0,1,1,97.0,1
+SEER_BRCA_00583,reihanenamdari/breast-cancer,Breast Cancer,61.0,14.0,1.3611111111111112,2,1,0,1,1,66.0,1
+SEER_BRCA_00153,reihanenamdari/breast-cancer,Breast Cancer,61.0,15.0,1.5625,2,5,0,1,2,98.0,1
+SEER_BRCA_00723,reihanenamdari/breast-cancer,Breast Cancer,46.0,52.0,18.77777777777778,2,5,0,1,2,44.0,0
+METABRIC_BRCA_06251,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,48.59,30.0,6.25,3,1,0,1,1,14.7,0
+ZKS_LUNG_LC-0392,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,76.0,29.0,5.840277777777778,2,0,0,1,1,20.0,1
+SEER_BRCA_02287,reihanenamdari/breast-cancer,Breast Cancer,46.0,4.0,0.5,2,4,0,1,2,38.0,0
+SEER_BRCA_00508,reihanenamdari/breast-cancer,Breast Cancer,56.0,15.0,1.5625,2,1,0,1,1,86.0,1
+SEER_BRCA_02165,reihanenamdari/breast-cancer,Breast Cancer,52.0,10.0,0.6944444444444444,2,2,0,1,1,58.0,1
+SEER_BRCA_01892,reihanenamdari/breast-cancer,Breast Cancer,49.0,38.0,10.027777777777777,2,3,0,1,1,4.0,0
+METABRIC_BRCA_00454,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,90.02,20.0,2.7777777777777777,2,0,0,1,0,46.83333333,0
+METABRIC_BRCA_04005,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,66.37,18.0,2.25,2,0,0,1,0,188.3666667,1
+SEER_BRCA_02102,reihanenamdari/breast-cancer,Breast Cancer,66.0,15.0,1.5625,2,1,0,1,1,71.0,1
+ZKS_LUNG_LC-0061,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,80.0,43.0,12.840277777777779,2,0,0,1,2,15.0,0
+SEER_BRCA_02108,reihanenamdari/breast-cancer,Breast Cancer,68.0,5.0,0.5,2,8,0,1,2,42.0,1
+ZKS_LUNG_LC-0659,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,38.0,18.0,2.25,2,0,0,1,0,68.0,0
+SEER_BRCA_03859,reihanenamdari/breast-cancer,Breast Cancer,59.0,15.0,1.5625,2,4,0,1,2,81.0,1
+SEER_BRCA_02918,reihanenamdari/breast-cancer,Breast Cancer,64.0,35.0,8.506944444444446,2,1,0,1,1,97.0,1
+SEER_BRCA_03704,reihanenamdari/breast-cancer,Breast Cancer,66.0,40.0,11.11111111111111,2,1,0,1,1,58.0,1
+SEER_BRCA_03294,reihanenamdari/breast-cancer,Breast Cancer,63.0,40.0,11.11111111111111,2,1,0,1,1,97.0,1
+METABRIC_BRCA_05341,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.37,20.0,2.7777777777777777,2,0,0,1,0,250.83333330000002,1
+ZKS_LUNG_LC-1916,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,44.0,6.0,0.5,2,0,0,1,0,64.0,1
+SEER_BRCA_03567,reihanenamdari/breast-cancer,Breast Cancer,59.0,35.0,8.506944444444446,2,9,0,1,2,58.0,1
+SEER_BRCA_00802,reihanenamdari/breast-cancer,Breast Cancer,45.0,6.0,0.5,1,1,0,1,1,85.0,1
+SEER_BRCA_01474,reihanenamdari/breast-cancer,Breast Cancer,47.0,20.0,2.7777777777777777,2,1,0,1,1,69.0,1
+SEER_BRCA_00877,reihanenamdari/breast-cancer,Breast Cancer,50.0,60.0,25.0,3,2,0,1,2,67.0,1
+ZKS_LUNG_LC-0451,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,65.0,45.0,14.0625,2,0,0,1,1,44.0,1
+ZKS_LUNG_LC-1671,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,41.0,22.0,3.3611111111111107,2,0,0,1,0,72.0,1
+SEER_BRCA_00756,reihanenamdari/breast-cancer,Breast Cancer,46.0,35.0,8.506944444444446,3,1,0,1,1,65.0,0
+ZKS_LUNG_LC-1182,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,52.0,18.77777777777778,2,0,0,1,2,25.0,0
+ZKS_LUNG_LC-1000,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,22.0,3.3611111111111107,2,0,0,1,0,51.0,0
+ZKS_LUNG_LC-1812,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,35.0,8.506944444444446,2,0,1,1,3,9.0,0
+SEER_BRCA_02549,reihanenamdari/breast-cancer,Breast Cancer,57.0,18.0,2.25,3,1,0,1,1,83.0,1
+SEER_BRCA_02072,reihanenamdari/breast-cancer,Breast Cancer,47.0,25.0,4.340277777777779,2,1,0,1,1,58.0,1
+SEER_BRCA_02466,reihanenamdari/breast-cancer,Breast Cancer,48.0,35.0,8.506944444444446,2,6,0,1,2,63.0,1
+ZKS_LUNG_LC-0865,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,14.0,1.3611111111111112,2,0,0,1,0,77.0,0
+SEER_BRCA_00638,reihanenamdari/breast-cancer,Breast Cancer,55.0,10.0,0.6944444444444444,2,1,0,1,1,85.0,1
+SEER_BRCA_01257,reihanenamdari/breast-cancer,Breast Cancer,59.0,15.0,1.5625,1,1,0,1,1,49.0,1
+SEER_BRCA_03684,reihanenamdari/breast-cancer,Breast Cancer,58.0,18.0,2.25,2,2,0,1,1,46.0,0
+METABRIC_BRCA_04281,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,60.0,23.0,3.6736111111111116,3,1,0,1,1,260.03333330000004,0
+ZKS_LUNG_LC-1687,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,61.0,20.0,2.7777777777777777,2,0,0,1,0,57.0,0
+SEER_BRCA_00414,reihanenamdari/breast-cancer,Breast Cancer,55.0,15.0,1.5625,2,1,0,1,1,3.0,1
+SEER_BRCA_03900,reihanenamdari/breast-cancer,Breast Cancer,49.0,35.0,8.506944444444446,2,4,0,1,2,104.0,1
+SEER_BRCA_00600,reihanenamdari/breast-cancer,Breast Cancer,45.0,32.0,7.111111111111111,3,4,0,1,2,52.0,1
+ZKS_LUNG_LC-1972,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,75.0,96.0,64.00000000000001,2,0,1,1,3,1.0,0
+SEER_BRCA_03132,reihanenamdari/breast-cancer,Breast Cancer,55.0,55.0,21.006944444444443,2,1,0,1,2,83.0,1
+SEER_BRCA_00239,reihanenamdari/breast-cancer,Breast Cancer,44.0,11.0,0.8402777777777777,2,2,0,1,1,77.0,1
+SEER_BRCA_03274,reihanenamdari/breast-cancer,Breast Cancer,64.0,45.0,14.0625,2,1,0,1,1,56.0,1
+SEER_BRCA_03903,reihanenamdari/breast-cancer,Breast Cancer,53.0,18.0,2.25,2,7,0,1,2,84.0,1
+SEER_BRCA_00367,reihanenamdari/breast-cancer,Breast Cancer,67.0,100.0,65.0,2,8,0,1,2,92.0,1
+SEER_BRCA_02815,reihanenamdari/breast-cancer,Breast Cancer,54.0,10.0,0.6944444444444444,1,1,0,1,1,101.0,1
+ZKS_LUNG_LC-1412,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,67.0,21.0,3.0624999999999996,2,0,0,1,0,61.0,1
+ZKS_LUNG_LC-1551,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,51.0,43.0,12.840277777777779,2,0,0,1,2,22.0,1
+SEER_BRCA_02960,reihanenamdari/breast-cancer,Breast Cancer,53.0,60.0,25.0,2,2,0,1,2,63.0,1
+METABRIC_BRCA_00641,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,56.34,14.0,1.3611111111111112,2,1,0,1,1,102.5666667,1
+SEER_BRCA_01498,reihanenamdari/breast-cancer,Breast Cancer,63.0,19.0,2.506944444444444,2,4,0,1,2,50.0,1
+SEER_BRCA_01527,reihanenamdari/breast-cancer,Breast Cancer,53.0,22.0,3.3611111111111107,2,1,0,1,1,81.0,1
+METABRIC_BRCA_05054,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,52.57,1.0,0.5,3,0,0,1,0,187.7,1
+SEER_BRCA_00545,reihanenamdari/breast-cancer,Breast Cancer,65.0,60.0,25.0,3,5,0,1,2,59.0,0
+METABRIC_BRCA_04718,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,44.27,99.0,65.0,1,0,0,1,1,198.33333330000002,0
+ZKS_LUNG_LC-1331,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,42.0,12.249999999999998,2,0,0,1,1,49.0,1
+ZKS_LUNG_LC-0164,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,35.0,8.506944444444446,2,0,0,1,1,38.0,1
+SEER_BRCA_00102,reihanenamdari/breast-cancer,Breast Cancer,39.0,45.0,14.0625,2,1,0,1,1,8.0,1
+SEER_BRCA_03592,reihanenamdari/breast-cancer,Breast Cancer,69.0,16.0,1.7777777777777777,3,1,0,1,1,31.0,0
+METABRIC_BRCA_00400,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,55.28,16.0,1.7777777777777777,3,0,0,1,0,22.46666667,0
+ZKS_LUNG_LC-0551,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,49.0,83.0,47.84027777777777,2,0,1,1,3,3.0,0
+SEER_BRCA_01071,reihanenamdari/breast-cancer,Breast Cancer,45.0,55.0,21.006944444444443,2,7,0,1,2,88.0,1
+METABRIC_BRCA_04998,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.27,32.0,7.111111111111111,3,6,0,1,1,65.56666667,0
+ZKS_LUNG_LC-1613,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,48.0,66.0,30.250000000000004,2,0,1,1,3,2.0,0
+ZKS_LUNG_LC-0501,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,35.0,20.0,2.7777777777777777,2,0,0,1,0,65.0,1
+SEER_BRCA_03279,reihanenamdari/breast-cancer,Breast Cancer,50.0,10.0,0.6944444444444444,1,2,0,1,1,69.0,1
+SEER_BRCA_02265,reihanenamdari/breast-cancer,Breast Cancer,47.0,27.0,5.0625,2,3,0,1,1,42.0,1
+ZKS_LUNG_LC-1279,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,56.0,39.0,10.562500000000002,2,0,1,1,3,6.0,0
+SEER_BRCA_01768,reihanenamdari/breast-cancer,Breast Cancer,63.0,20.0,2.7777777777777777,2,3,0,1,1,50.0,0
+SEER_BRCA_01099,reihanenamdari/breast-cancer,Breast Cancer,60.0,50.0,17.361111111111114,2,10,0,1,2,64.0,1
+METABRIC_BRCA_00215,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,75.63,40.0,11.11111111111111,2,0,0,1,1,122.2,1
+METABRIC_BRCA_02853,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,36.25,23.0,3.6736111111111116,2,0,0,1,0,269.6333333,1
+SEER_BRCA_00781,reihanenamdari/breast-cancer,Breast Cancer,60.0,30.0,6.25,3,1,0,1,1,88.0,1
+ZKS_LUNG_LC-0839,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,70.0,32.0,7.111111111111111,2,0,0,1,2,20.0,0
+METABRIC_BRCA_04929,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,59.49,26.0,4.694444444444445,3,6,0,1,1,40.0,0
+METABRIC_BRCA_03530,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,70.94,26.0,4.694444444444445,2,1,0,1,1,112.96666670000002,0
+SEER_BRCA_03172,reihanenamdari/breast-cancer,Breast Cancer,68.0,15.0,1.5625,2,2,0,1,1,89.0,1
+SEER_BRCA_00462,reihanenamdari/breast-cancer,Breast Cancer,58.0,17.0,2.006944444444444,2,3,0,1,1,58.0,1
+METABRIC_BRCA_00428,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,85.21,20.0,2.7777777777777777,3,4,0,1,1,55.93333333,1
+SEER_BRCA_00198,reihanenamdari/breast-cancer,Breast Cancer,52.0,30.0,6.25,3,2,0,1,1,53.0,1
+SEER_BRCA_03579,reihanenamdari/breast-cancer,Breast Cancer,64.0,37.0,9.506944444444446,3,1,0,1,1,78.0,1
+ZKS_LUNG_LC-0125,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,66.0,33.0,7.562500000000001,2,0,0,1,1,39.0,0
+SEER_BRCA_02254,reihanenamdari/breast-cancer,Breast Cancer,65.0,23.0,3.6736111111111116,2,2,0,1,1,74.0,1
+SEER_BRCA_02215,reihanenamdari/breast-cancer,Breast Cancer,68.0,25.0,4.340277777777779,3,9,0,1,2,58.0,1
+ZKS_LUNG_LC-0469,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,68.0,35.0,8.506944444444446,2,0,0,1,1,27.0,1
+SEER_BRCA_01283,reihanenamdari/breast-cancer,Breast Cancer,65.0,8.0,0.5,2,1,0,1,1,98.0,1
+SEER_BRCA_00060,reihanenamdari/breast-cancer,Breast Cancer,56.0,18.0,2.25,2,2,0,1,1,80.0,1
+SEER_BRCA_03400,reihanenamdari/breast-cancer,Breast Cancer,50.0,24.0,4.000000000000001,3,24,0,1,2,41.0,0
+SEER_BRCA_00476,reihanenamdari/breast-cancer,Breast Cancer,53.0,16.0,1.7777777777777777,1,3,0,1,1,56.0,1
+SEER_BRCA_04022,reihanenamdari/breast-cancer,Breast Cancer,46.0,30.0,6.25,2,2,0,1,1,100.0,1
+ZKS_LUNG_LC-0622,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,59.0,28.0,5.444444444444445,2,0,0,1,0,61.0,1
+SEER_BRCA_03622,reihanenamdari/breast-cancer,Breast Cancer,56.0,30.0,6.25,3,7,0,1,2,95.0,1
+METABRIC_BRCA_05638,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,65.14,20.0,2.7777777777777777,2,0,0,1,0,195.7,0
+ZKS_LUNG_LC-0860,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,62.0,47.0,15.340277777777779,2,0,0,1,1,28.0,1
+SEER_BRCA_03297,reihanenamdari/breast-cancer,Breast Cancer,54.0,36.0,9.0,2,1,0,1,1,88.0,1
+SEER_BRCA_03154,reihanenamdari/breast-cancer,Breast Cancer,52.0,15.0,1.5625,2,4,0,1,2,100.0,1
+METABRIC_BRCA_04313,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,58.02,40.0,11.11111111111111,3,5,0,1,1,300.7,0
+METABRIC_BRCA_05411,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,43.61,18.0,2.25,3,1,0,1,1,26.0,0
+METABRIC_BRCA_04767,raghadalharbi/breast-cancer-gene-expression-profiles-metabric,Breast Cancer,74.86,40.0,11.11111111111111,3,1,0,1,1,47.13333333,0
+SEER_BRCA_01162,reihanenamdari/breast-cancer,Breast Cancer,61.0,18.0,2.25,2,2,0,1,1,81.0,1
+SEER_BRCA_01477,reihanenamdari/breast-cancer,Breast Cancer,57.0,13.0,1.1736111111111112,2,3,0,1,1,94.0,1
+ZKS_LUNG_LC-1008,zkskhurram/lung-cancer-clinical-dataset-20152025,Lung and Colon Cancer,60.0,64.0,28.444444444444443,2,0,0,1,2,16.0,0
+SEER_BRCA_00329,reihanenamdari/breast-cancer,Breast Cancer,60.0,25.0,4.340277777777779,1,9,0,1,2,89.0,1

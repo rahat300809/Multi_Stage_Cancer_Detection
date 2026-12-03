@@ -1,0 +1,5 @@
+XAI Method,Avg Drop % (lower=better),Avg Increase % (higher=better),Deletion AUC (lower=better),Insertion AUC (higher=better)
+gradcam,42.7,11.54,0.679,0.8376
+gradcam_pp,3.97,16.35,0.526,0.8899
+layercam,69.7,0.96,0.4882,0.8558
+fused,10.52,11.54,0.5227,0.8845

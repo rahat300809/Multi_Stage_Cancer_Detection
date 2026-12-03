@@ -1,0 +1,523 @@
+{
+  "total_images": 130002,
+  "num_organs": 8,
+  "num_subclasses": 26,
+  "val_ratio_target": 0.15,
+  "test_ratio_target": 0.15,
+  "seed": 42,
+  "cluster_stats": {
+    "total_unique_clusters": 67740,
+    "global_largest_cluster": 138,
+    "global_avg_cluster_size": 1.9191,
+    "global_singleton_clusters": 55993,
+    "per_subclass": {
+      "all_benign": {
+        "num_images": 5000,
+        "unique_clusters": 2783,
+        "largest_cluster": 40,
+        "avg_cluster_size": 1.7966,
+        "singleton_clusters": 2012,
+        "threshold_used": 0.999
+      },
+      "all_early": {
+        "num_images": 5000,
+        "unique_clusters": 3411,
+        "largest_cluster": 24,
+        "avg_cluster_size": 1.4658,
+        "singleton_clusters": 2627,
+        "threshold_used": 0.999
+      },
+      "all_pre": {
+        "num_images": 5000,
+        "unique_clusters": 3234,
+        "largest_cluster": 30,
+        "avg_cluster_size": 1.5461,
+        "singleton_clusters": 2489,
+        "threshold_used": 0.9985
+      },
+      "all_pro": {
+        "num_images": 5000,
+        "unique_clusters": 4635,
+        "largest_cluster": 9,
+        "avg_cluster_size": 1.0787,
+        "singleton_clusters": 4350,
+        "threshold_used": 0.9997
+      },
+      "brain_glioma": {
+        "num_images": 5000,
+        "unique_clusters": 4189,
+        "largest_cluster": 31,
+        "avg_cluster_size": 1.1936,
+        "singleton_clusters": 3735,
+        "threshold_used": 0.996
+      },
+      "brain_menin": {
+        "num_images": 5000,
+        "unique_clusters": 4055,
+        "largest_cluster": 73,
+        "avg_cluster_size": 1.233,
+        "singleton_clusters": 3555,
+        "threshold_used": 0.996
+      },
+      "brain_tumor": {
+        "num_images": 5000,
+        "unique_clusters": 4453,
+        "largest_cluster": 11,
+        "avg_cluster_size": 1.1228,
+        "singleton_clusters": 4065,
+        "threshold_used": 0.997
+      },
+      "breast_benign": {
+        "num_images": 5000,
+        "unique_clusters": 3808,
+        "largest_cluster": 83,
+        "avg_cluster_size": 1.313,
+        "singleton_clusters": 3140,
+        "threshold_used": 0.997
+      },
+      "breast_malignant": {
+        "num_images": 5000,
+        "unique_clusters": 4581,
+        "largest_cluster": 104,
+        "avg_cluster_size": 1.0915,
+        "singleton_clusters": 4412,
+        "threshold_used": 0.998
+      },
+      "cervix_dyk": {
+        "num_images": 5000,
+        "unique_clusters": 1195,
+        "largest_cluster": 107,
+        "avg_cluster_size": 4.1841,
+        "singleton_clusters": 787,
+        "threshold_used": 0.996
+      },
+      "cervix_koc": {
+        "num_images": 5000,
+        "unique_clusters": 984,
+        "largest_cluster": 104,
+        "avg_cluster_size": 5.0813,
+        "singleton_clusters": 629,
+        "threshold_used": 0.996
+      },
+      "cervix_mep": {
+        "num_images": 5000,
+        "unique_clusters": 1661,
+        "largest_cluster": 77,
+        "avg_cluster_size": 3.0102,
+        "singleton_clusters": 1122,
+        "threshold_used": 0.997
+      },
+      "cervix_pab": {
+        "num_images": 5000,
+        "unique_clusters": 2351,
+        "largest_cluster": 118,
+        "avg_cluster_size": 2.1268,
+        "singleton_clusters": 1738,
+        "threshold_used": 0.9985
+      },
+      "cervix_sfi": {
+        "num_images": 5000,
+        "unique_clusters": 1354,
+        "largest_cluster": 119,
+        "avg_cluster_size": 3.6928,
+        "singleton_clusters": 927,
+        "threshold_used": 0.9975
+      },
+      "kidney_normal": {
+        "num_images": 5000,
+        "unique_clusters": 569,
+        "largest_cluster": 138,
+        "avg_cluster_size": 8.7873,
+        "singleton_clusters": 313,
+        "threshold_used": 0.9997
+      },
+      "kidney_tumor": {
+        "num_images": 5000,
+        "unique_clusters": 4258,
+        "largest_cluster": 72,
+        "avg_cluster_size": 1.1743,
+        "singleton_clusters": 3830,
+        "threshold_used": 0.9985
+      },
+      "colon_aca": {
+        "num_images": 5000,
+        "unique_clusters": 325,
+        "largest_cluster": 66,
+        "avg_cluster_size": 15.3846,
+        "singleton_clusters": 35,
+        "threshold_used": 0.9985
+      },
+      "colon_bnt": {
+        "num_images": 5000,
+        "unique_clusters": 400,
+        "largest_cluster": 113,
+        "avg_cluster_size": 12.5,
+        "singleton_clusters": 82,
+        "threshold_used": 0.999
+      },
+      "lung_aca": {
+        "num_images": 5000,
+        "unique_clusters": 232,
+        "largest_cluster": 111,
+        "avg_cluster_size": 21.5517,
+        "singleton_clusters": 10,
+        "threshold_used": 0.996
+      },
+      "lung_bnt": {
+        "num_images": 5000,
+        "unique_clusters": 370,
+        "largest_cluster": 91,
+        "avg_cluster_size": 13.5135,
+        "singleton_clusters": 63,
+        "threshold_used": 0.9975
+      },
+      "lung_scc": {
+        "num_images": 5000,
+        "unique_clusters": 227,
+        "largest_cluster": 123,
+        "avg_cluster_size": 22.0264,
+        "singleton_clusters": 9,
+        "threshold_used": 0.997
+      },
+      "lymph_cll": {
+        "num_images": 5000,
+        "unique_clusters": 4752,
+        "largest_cluster": 7,
+        "avg_cluster_size": 1.0522,
+        "singleton_clusters": 4564,
+        "threshold_used": 0.9997
+      },
+      "lymph_fl": {
+        "num_images": 5000,
+        "unique_clusters": 3238,
+        "largest_cluster": 95,
+        "avg_cluster_size": 1.5442,
+        "singleton_clusters": 2690,
+        "threshold_used": 0.9993
+      },
+      "lymph_mcl": {
+        "num_images": 5000,
+        "unique_clusters": 3868,
+        "largest_cluster": 131,
+        "avg_cluster_size": 1.2927,
+        "singleton_clusters": 3363,
+        "threshold_used": 0.9995
+      },
+      "oral_normal": {
+        "num_images": 5001,
+        "unique_clusters": 3558,
+        "largest_cluster": 135,
+        "avg_cluster_size": 1.4056,
+        "singleton_clusters": 2948,
+        "threshold_used": 0.998
+      },
+      "oral_scc": {
+        "num_images": 5001,
+        "unique_clusters": 3249,
+        "largest_cluster": 110,
+        "avg_cluster_size": 1.5392,
+        "singleton_clusters": 2498,
+        "threshold_used": 0.996
+      }
+    }
+  },
+  "leakage_free_split": {
+    "split_counts": {
+      "train": 91002,
+      "test": 19501,
+      "val": 19499
+    },
+    "clusters_spanning_train_val": 0,
+    "clusters_spanning_train_test": 0,
+    "clusters_spanning_val_test": 0,
+    "clusters_spanning_any_split": 0,
+    "test_images_sharing_cluster_with_train": 0,
+    "test_leakage_rate": 0.0,
+    "val_images_sharing_cluster_with_train": 0,
+    "val_leakage_rate": 0.0,
+    "per_subclass_split_counts": {
+      "all_benign": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "all_early": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "all_pre": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "all_pro": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "brain_glioma": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "brain_menin": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "brain_tumor": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "breast_benign": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "breast_malignant": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_dyk": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_koc": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_mep": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_pab": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_sfi": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "colon_aca": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "colon_bnt": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "kidney_normal": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "kidney_tumor": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lung_aca": {
+        "train": 3500,
+        "val": 751,
+        "test": 749
+      },
+      "lung_bnt": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lung_scc": {
+        "train": 3500,
+        "val": 748,
+        "test": 752
+      },
+      "lymph_cll": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lymph_fl": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lymph_mcl": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "oral_normal": {
+        "train": 3501,
+        "val": 750,
+        "test": 750
+      },
+      "oral_scc": {
+        "train": 3501,
+        "val": 750,
+        "test": 750
+      }
+    }
+  },
+  "standard_split": {
+    "split_counts": {
+      "train": 91000,
+      "test": 19501,
+      "val": 19501
+    },
+    "clusters_spanning_train_val": 4869,
+    "clusters_spanning_train_test": 4871,
+    "clusters_spanning_val_test": 2837,
+    "clusters_spanning_any_split": 7591,
+    "test_images_sharing_cluster_with_train": 10454,
+    "test_leakage_rate": 0.536075,
+    "val_images_sharing_cluster_with_train": 10428,
+    "val_leakage_rate": 0.534742,
+    "per_subclass_split_counts": {
+      "all_benign": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "all_early": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "all_pre": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "all_pro": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "brain_glioma": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "brain_menin": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "brain_tumor": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "breast_benign": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "breast_malignant": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_dyk": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_koc": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_mep": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_pab": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "cervix_sfi": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "colon_aca": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "colon_bnt": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "kidney_normal": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "kidney_tumor": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lung_aca": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lung_bnt": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lung_scc": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lymph_cll": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lymph_fl": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "lymph_mcl": {
+        "train": 3500,
+        "val": 750,
+        "test": 750
+      },
+      "oral_normal": {
+        "train": 3500,
+        "val": 751,
+        "test": 750
+      },
+      "oral_scc": {
+        "train": 3500,
+        "val": 750,
+        "test": 751
+      }
+    }
+  },
+  "artifacts": {
+    "splits_leakage_free": "f:\\OneDrive\\Desktop\\Cancer\\artifacts\\splits_leakage_free.csv",
+    "splits_standard": "f:\\OneDrive\\Desktop\\Cancer\\artifacts\\splits_standard.csv",
+    "leakage_audit_summary": "f:\\OneDrive\\Desktop\\Cancer\\artifacts\\leakage_audit_summary.json"
+  }
+}

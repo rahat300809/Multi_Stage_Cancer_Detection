@@ -1,0 +1,320 @@
+{
+  "seed": 42,
+  "total_rows": 7422,
+  "columns": [
+    "record_id",
+    "source_dataset",
+    "cancer_organ",
+    "age",
+    "tumor_size_mm",
+    "roi_area_pct_proxy",
+    "grade",
+    "lymph_nodes_pos",
+    "metastasis_flag",
+    "treatment_received",
+    "stage_label",
+    "survival_months",
+    "favorable_outcome"
+  ],
+  "rows_per_source_dataset": {
+    "reihanenamdari/breast-cancer": 4023,
+    "zkskhurram/lung-cancer-clinical-dataset-20152025": 2000,
+    "raghadalharbi/breast-cancer-gene-expression-profiles-metabric": 1399
+  },
+  "rows_per_cancer_organ": {
+    "Breast Cancer": 5422,
+    "Lung and Colon Cancer": 2000
+  },
+  "split_sizes": {
+    "train": 5195,
+    "val": 1113,
+    "test": 1114
+  },
+  "stage_distribution_and_outcomes": {
+    "Stage I": {
+      "stage_label": 0,
+      "count": 1052,
+      "train_count": 736,
+      "val_count": 157,
+      "test_count": 159,
+      "favorable_outcome_rate": 0.630228,
+      "tumor_size_mm_mean": 18.9952,
+      "roi_area_pct_proxy_mean": 2.8946,
+      "survival_months_mean": 102.5608,
+      "metastasis_rate": 0.007605
+    },
+    "Stage II": {
+      "stage_label": 1,
+      "count": 3721,
+      "train_count": 2605,
+      "val_count": 558,
+      "test_count": 558,
+      "favorable_outcome_rate": 0.743886,
+      "tumor_size_mm_mean": 25.45,
+      "roi_area_pct_proxy_mean": 5.5298,
+      "survival_months_mean": 78.2242,
+      "metastasis_rate": 0.001881
+    },
+    "Stage III": {
+      "stage_label": 2,
+      "count": 2164,
+      "train_count": 1515,
+      "val_count": 324,
+      "test_count": 325,
+      "favorable_outcome_rate": 0.606747,
+      "tumor_size_mm_mean": 46.4815,
+      "roi_area_pct_proxy_mean": 18.29,
+      "survival_months_mean": 58.2505,
+      "metastasis_rate": 0.073937
+    },
+    "Stage IV": {
+      "stage_label": 3,
+      "count": 485,
+      "train_count": 339,
+      "val_count": 74,
+      "test_count": 72,
+      "favorable_outcome_rate": 0.05567,
+      "tumor_size_mm_mean": 71.0557,
+      "roi_area_pct_proxy_mean": 36.4159,
+      "survival_months_mean": 8.4025,
+      "metastasis_rate": 1.0
+    }
+  },
+  "organ_x_stage_counts": {
+    "Breast Cancer|Stage I": 475,
+    "Breast Cancer|Stage II": 3234,
+    "Breast Cancer|Stage III": 1704,
+    "Breast Cancer|Stage IV": 9,
+    "Lung and Colon Cancer|Stage I": 577,
+    "Lung and Colon Cancer|Stage II": 487,
+    "Lung and Colon Cancer|Stage III": 460,
+    "Lung and Colon Cancer|Stage IV": 476
+  },
+  "source_dataset_ingestion": [
+    {
+      "slug": "reihanenamdari/breast-cancer",
+      "csv_file": "Breast_Cancer.csv",
+      "raw_rows": 4024,
+      "exact_duplicates_dropped": 1,
+      "harmonized_rows": 4023
+    },
+    {
+      "slug": "raghadalharbi/breast-cancer-gene-expression-profiles-metabric",
+      "csv_file": "METABRIC_RNA_Mutation.csv",
+      "raw_rows": 1904,
+      "dropped_un_staged_or_stage0": 505,
+      "harmonized_rows": 1399
+    },
+    {
+      "slug": "zkskhurram/lung-cancer-clinical-dataset-20152025",
+      "csv_file": "lung_cancer_dataset.csv",
+      "raw_rows": 2000,
+      "harmonized_rows": 2000
+    }
+  ],
+  "audited_datasets": [
+    {
+      "requested_slug": "reihanamd/breast-cancer-survival",
+      "resolved_slug": "reihanenamdari/breast-cancer",
+      "status": "resolved_and_included",
+      "reason": "Requested slug returned HTTP 403; exact SEER breast cancer dataset found under reihanenamdari/breast-cancer and included."
+    },
+    {
+      "requested_slug": "zkskhurram/lung-cancer-dataset",
+      "resolved_slug": "zkskhurram/lung-cancer-clinical-dataset-20152025",
+      "status": "resolved_and_included",
+      "reason": "Requested slug returned HTTP 403; exact lung clinical dataset found under zkskhurram/lung-cancer-clinical-dataset-20152025 and included."
+    },
+    {
+      "requested_slug": "rashadmammadov/lung-cancer-prediction",
+      "resolved_slug": "rashadrmammadov/lung-cancer-prediction",
+      "status": "skipped",
+      "reason": "Requested slug returned HTTP 403; resolved slug (23,658 rows) lacks survival status/outcome (favorable_outcome) and has uncorrelated uniform tumor size (~55.5 mm) and survival (~59.8 mo) across all four stages."
+    },
+    {
+      "requested_slug": "sashankavs/cancer-treatment-performance-dashboard-dataset",
+      "resolved_slug": "olagokeblissman/cancer-treatment-performance-dashboard-dataset",
+      "status": "skipped",
+      "reason": "Requested slug returned HTTP 403; resolved Excel dataset (450 rows) lacks tumor_size_mm, age, and survival_months."
+    },
+    {
+      "requested_slug": "yasserh/breast-cancer-dataset",
+      "resolved_slug": "yasserh/breast-cancer-dataset",
+      "status": "skipped",
+      "reason": "WDBC FNA cytology features only (569 rows); lacks stage_label, survival_months, and vital status."
+    },
+    {
+      "requested_slug": "mysarahmadbhat/lung-cancer",
+      "resolved_slug": "mysarahmadbhat/lung-cancer",
+      "status": "skipped",
+      "reason": "Symptom survey only (309 rows); lacks stage_label, tumor_size_mm, and survival_months."
+    }
+  ],
+  "train_fitted_imputers": {
+    "age_median": 57.0,
+    "global_size_median": 26.0,
+    "size_by_organ_stage": {
+      "Breast Cancer|0": 16.0,
+      "Breast Cancer|1": 22.0,
+      "Breast Cancer|2": 39.5,
+      "Breast Cancer|3": 33.0,
+      "Lung and Colon Cancer|0": 20.0,
+      "Lung and Colon Cancer|1": 40.0,
+      "Lung and Colon Cancer|2": 55.0,
+      "Lung and Colon Cancer|3": 73.0
+    },
+    "size_by_stage": {
+      "0": 18.0,
+      "1": 24.0,
+      "2": 45.0,
+      "3": 73.0
+    },
+    "global_grade_median": 2,
+    "grade_by_stage": {
+      "0": 2,
+      "1": 2,
+      "2": 2,
+      "3": 2
+    },
+    "survival_months_median": 65.0
+  },
+  "verification": {
+    "zero_nans_verified": true,
+    "zero_overlap_verified": true,
+    "stage_totals_verified": true,
+    "total_rows": 7422,
+    "split_rows": {
+      "train": 5195,
+      "val": 1113,
+      "test": 1114
+    }
+  },
+  "column_stats": {
+    "record_id": {
+      "dtype": "str",
+      "nulls": 0,
+      "nunique": 7422,
+      "top_values": {
+        "SEER_BRCA_00000": 1,
+        "SEER_BRCA_00001": 1,
+        "SEER_BRCA_00002": 1,
+        "SEER_BRCA_00003": 1,
+        "SEER_BRCA_00004": 1,
+        "SEER_BRCA_00005": 1,
+        "SEER_BRCA_00006": 1,
+        "SEER_BRCA_00007": 1,
+        "SEER_BRCA_00008": 1,
+        "SEER_BRCA_00009": 1
+      }
+    },
+    "source_dataset": {
+      "dtype": "str",
+      "nulls": 0,
+      "nunique": 3,
+      "top_values": {
+        "reihanenamdari/breast-cancer": 4023,
+        "zkskhurram/lung-cancer-clinical-dataset-20152025": 2000,
+        "raghadalharbi/breast-cancer-gene-expression-profiles-metabric": 1399
+      }
+    },
+    "cancer_organ": {
+      "dtype": "str",
+      "nulls": 0,
+      "nunique": 2,
+      "top_values": {
+        "Breast Cancer": 5422,
+        "Lung and Colon Cancer": 2000
+      }
+    },
+    "age": {
+      "dtype": "float64",
+      "nulls": 0,
+      "min": 21.93,
+      "median": 57.0,
+      "mean": 57.045519,
+      "std": 10.737667,
+      "max": 96.29
+    },
+    "tumor_size_mm": {
+      "dtype": "float64",
+      "nulls": 0,
+      "min": 1.0,
+      "median": 26.0,
+      "mean": 33.647332,
+      "std": 22.127753,
+      "max": 180.0
+    },
+    "roi_area_pct_proxy": {
+      "dtype": "float64",
+      "nulls": 0,
+      "min": 0.5,
+      "median": 4.694444,
+      "mean": 10.895025,
+      "std": 14.008748,
+      "max": 65.0
+    },
+    "grade": {
+      "dtype": "int64",
+      "nulls": 0,
+      "min": 1.0,
+      "median": 2.0,
+      "mean": 2.161681,
+      "std": 0.563688,
+      "max": 4.0
+    },
+    "lymph_nodes_pos": {
+      "dtype": "int64",
+      "nulls": 0,
+      "min": 0.0,
+      "median": 1.0,
+      "mean": 2.612503,
+      "std": 4.5059,
+      "max": 46.0
+    },
+    "metastasis_flag": {
+      "dtype": "int64",
+      "nulls": 0,
+      "min": 0.0,
+      "median": 0.0,
+      "mean": 0.088925,
+      "std": 0.284654,
+      "max": 1.0
+    },
+    "treatment_received": {
+      "dtype": "int64",
+      "nulls": 0,
+      "min": 0.0,
+      "median": 1.0,
+      "mean": 0.99232,
+      "std": 0.087304,
+      "max": 1.0
+    },
+    "stage_label": {
+      "dtype": "int64",
+      "nulls": 0,
+      "min": 0.0,
+      "median": 1.0,
+      "mean": 1.280517,
+      "std": 0.78491,
+      "max": 3.0
+    },
+    "survival_months": {
+      "dtype": "float64",
+      "nulls": 0,
+      "min": 0.1,
+      "median": 65.0,
+      "mean": 71.287447,
+      "std": 51.040887,
+      "max": 351.0
+    },
+    "favorable_outcome": {
+      "dtype": "int64",
+      "nulls": 0,
+      "min": 0.0,
+      "median": 1.0,
+      "mean": 0.642819,
+      "std": 0.479201,
+      "max": 1.0
+    }
+  }
+}
