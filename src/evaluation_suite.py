@@ -549,9 +549,10 @@ def plot_model_comparison_bar(
     bar_w = total_width / max(n_models, 1)
 
     palette = ["#1D4ED8", "#0D9488", "#D97706", "#DC2626", "#7C3AED", "#334155"]
-    fig, ax = plt.subplots(figsize=(max(8.5, 2.2 * n_metrics), 5.6), dpi=300, facecolor="#FFFFFF")
+    fig, ax = plt.subplots(figsize=(max(10.5, 2.7 * n_metrics), 6.2), dpi=300, facecolor="#FFFFFF")
 
     max_val = 0.0
+    min_val = float("inf")
     for m_idx, m_name in enumerate(model_names):
         vals = []
         err_low = []
@@ -568,39 +569,48 @@ def plot_model_comparison_bar(
                 err_low.append(lo)
                 err_high.append(hi)
                 max_val = max(max_val, v + hi)
+                min_val = min(min_val, v - lo)
             else:
                 v = float(raw)
                 vals.append(v)
                 err_low.append(0.0)
                 err_high.append(0.0)
                 max_val = max(max_val, v)
+                min_val = min(min_val, v)
 
         offset = (m_idx - (n_models - 1) / 2.0) * bar_w
         yerr = [err_low, err_high] if has_err else None
         bars = ax.bar(
-            x + offset, vals, width=bar_w * 0.92,
-            yerr=yerr, capsize=3 if has_err else 0,
+            x + offset, vals, width=bar_w * 0.90,
+            yerr=yerr, capsize=2.5 if has_err else 0,
             color=palette[m_idx % len(palette)], edgecolor="#1E293B", linewidth=0.6,
             label=m_name,
         )
+        y_span = max(max_val - (max(0.0, min_val - 0.025) if min_val >= 0.85 else 0.0), 0.05)
         for bar, v, hi in zip(bars, vals, err_high):
             ax.text(
                 bar.get_x() + bar.get_width() / 2.0,
-                v + hi + (0.018 * max(max_val, 1.0)),
-                f"{v:.3f}", ha="center", va="bottom", fontsize=7.8, fontweight="bold", color="#0F172A",
+                v + hi + (0.015 * y_span),
+                f"{v:.4f}" if min_val >= 0.85 else f"{v:.3f}",
+                ha="center", va="bottom",
+                rotation=90 if n_models >= 5 else 0,
+                fontsize=7.2 if n_models >= 5 else 7.8,
+                fontweight="bold", color="#0F172A",
             )
 
+    y_lo = max(0.0, round(min_val - 0.025, 2)) if min_val >= 0.85 else 0.0
+    y_hi = max_val + (0.22 * max(max_val - y_lo, 0.05))
     ax.set_xticks(x)
-    ax.set_xticklabels(metric_names, fontsize=10, fontweight="bold")
-    ax.set_ylim(0.0, max(1.12, max_val * 1.18))
+    ax.set_xticklabels(metric_names, fontsize=10.5, fontweight="bold")
+    ax.set_ylim(y_lo, min(1.03, y_hi) if max_val <= 1.0 else y_hi)
     ax.set_ylabel("Score", fontsize=11, fontweight="bold")
-    ax.set_title(title, fontsize=13, fontweight="bold", pad=28)
+    ax.set_title(title, fontsize=13, fontweight="bold", pad=48)
     ax.grid(axis="y", linestyle="--", alpha=0.35)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
     ax.legend(
-        frameon=True, fontsize=9.5, loc="lower center",
-        bbox_to_anchor=(0.5, 1.01), ncol=min(max(n_models, 1), 4),
+        frameon=True, fontsize=9.0, loc="lower center",
+        bbox_to_anchor=(0.5, 1.01), ncol=min(max(n_models, 1), 3),
     )
 
     fig.tight_layout()
